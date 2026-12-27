@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "agent-activity.gif"
 WIDTH, HEIGHT = 880, 330
-FRAMES = 36
+FRAMES = 48
 
 
 def load_font(paths, size):
@@ -132,7 +132,7 @@ def build_frame(frame_no, repos, merged):
     draw.text((250, 256), "recall → reason → act → evaluate → feedback", font=code_font, fill=(62, 87, 106, 255))
     draw.text((48, 278), "return memory.update(feedback)", font=code_font, fill=(11, 130, 110, 255))
     snake_route = [(x, 287) for x in range(430, 790, 14)] + [(x, 287) for x in range(790, 430, -14)]
-    head = (frame_no * 2) % len(snake_route)
+    head = frame_no % len(snake_route)
     for tail in range(14, -1, -1):
         x, y = snake_route[(head - tail) % len(snake_route)]
         color = (130, 91, 220, 70 + int((14 - tail) / 14 * 170)) if tail % 2 else (16, 157, 143, 70 + int((14 - tail) / 14 * 170))
@@ -146,7 +146,7 @@ def build_frame(frame_no, repos, merged):
 def main():
     repos, merged = github_stats()
     frames = [build_frame(frame, repos, merged) for frame in range(FRAMES)]
-    frames[0].save(OUTPUT, save_all=True, append_images=frames[1:], duration=95, loop=0, disposal=2, optimize=True)
+    frames[0].save(OUTPUT, save_all=True, append_images=frames[1:], duration=140, loop=0, disposal=2, optimize=True)
     print(f"generated {OUTPUT} with {len(frames)} frames")
 
 
