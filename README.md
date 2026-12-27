@@ -26,13 +26,13 @@
   <img src="assets/stats-card.svg" width="100%" alt="已合并 Pull Requests 统计" />
 </p>
 
-<h3>动态 GitHub 活跃度</h3>
+<h3>动态开源活动</h3>
 
 <p align="center">
-  <img src="assets/github-metrics.svg" width="100%" alt="GitHub 动态活跃度、仓库和语言统计" />
+  <img src="assets/agent-activity.gif" width="100%" alt="代码贪吃蛇和 Agent 反馈循环动画" />
 </p>
 
-<sub>GitHub Actions 每天自动生成，包含活跃度、社区数据、仓库数据和语言占比</sub>
+<sub>GitHub Actions 自动生成，展示代码流动和 Agent 的 Memory → Reasoning → Action → Evaluation → Feedback 循环</sub>
 
 <h3>已合并的 Pull Requests</h3>
 
