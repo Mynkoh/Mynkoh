@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="mailto:gouyuhou@gmail.com"><img src="https://img.shields.io/badge/Email-gouyuhou%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/gouyu-hou?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20repositories-111827?style=flat-square&logo=github&logoColor=white" alt="View repositories" /></a>
+  <a href="https://github.com/Mynkoh?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20repositories-111827?style=flat-square&logo=github&logoColor=white" alt="View repositories" /></a>
   <img src="https://img.shields.io/badge/2027-本科在读-2563EB?style=flat-square" alt="2027 undergraduate" />
 </p>
 
 ## 👋 关于我
 
-你好，我是 **Xiao Hou（gouyu-hou）**，2027 届本科在读，专注 **AI Agent、后端与全栈工程**。
+你好，我是 **Mynkoh**，2027 届本科在读，专注 **AI Agent、后端与全栈工程**。
 
 我关心 Agent 如何把一次任务里的经验，变成下一次可以调用、验证和改进的能力。当前主要围绕下面几个方向持续实践：
 
@@ -68,12 +68,12 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/gouyu-hou/keyan-agent">keyan-agent</a></h3>
+      <h3><a href="https://github.com/Mynkoh/keyan-agent">keyan-agent</a></h3>
       <p>从 PDF 到可追问、可溯源的科研知识库，面向读论文、做选题和写综述的 AI 文献工作台。</p>
       <p><sub>FastAPI · Next.js · LangGraph · RAG · OCR · arXiv</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/gouyu-hou/CodexBridge-Weixin">CodexBridge-Weixin</a></h3>
+      <h3><a href="https://github.com/Mynkoh/CodexBridge-Weixin">CodexBridge-Weixin</a></h3>
       <p>把 Codex 接入微信，支持扫码使用、同步对话，并让电脑端 Codex 参与操作。</p>
       <p><sub>TypeScript · Electron · OpenAI · WeChat</sub></p>
     </td>
@@ -87,6 +87,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gouyu-hou"><img src="https://img.shields.io/badge/GitHub-gouyu--hou-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub gouyu-hou" /></a>
+  <a href="https://github.com/Mynkoh"><img src="https://img.shields.io/badge/GitHub-Mynkoh-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub Mynkoh" /></a>
   <a href="mailto:gouyuhou@gmail.com"><img src="https://img.shields.io/badge/联系我-gouyuhou%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Contact Xiao Hou" /></a>
 </p>

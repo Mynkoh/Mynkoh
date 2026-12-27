@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 
-const USER = process.env.PROFILE_USER || "gouyu-hou";
+const USER = process.env.PROFILE_USER || "Mynkoh";
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || "";
 const ROOT = process.cwd();
 

@@ -12,7 +12,7 @@
 import { mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-const USER = process.env.PROFILE_USER || 'gouyu-hou';
+const USER = process.env.PROFILE_USER || 'Mynkoh';
 const ROOT = process.cwd();
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 
