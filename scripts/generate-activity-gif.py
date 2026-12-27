@@ -5,36 +5,27 @@ import os
 import urllib.parse
 import urllib.request
 
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "agent-activity.gif"
-WIDTH, HEIGHT = 880, 360
-FRAME_COUNT = 36
+WIDTH, HEIGHT = 880, 330
+FRAMES = 36
 
 
-def font(paths, size):
+def load_font(paths, size):
     for path in paths:
         try:
             return ImageFont.truetype(path, size)
         except OSError:
-            pass
+            continue
     return ImageFont.load_default()
 
 
-FONT_BOLD = [
-    "C:/Windows/Fonts/segoeuib.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
-]
-FONT_REGULAR = [
-    "C:/Windows/Fonts/segoeui.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-]
-FONT_MONO = [
-    "C:/Windows/Fonts/consolab.ttf",
-    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
-]
+FONT_BOLD = ["C:/Windows/Fonts/segoeuib.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+FONT_REGULAR = ["C:/Windows/Fonts/segoeui.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+FONT_MONO = ["C:/Windows/Fonts/consolab.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"]
 
 
 def github_stats():
@@ -52,112 +43,111 @@ def github_stats():
     try:
         profile = fetch(f"/users/{urllib.parse.quote(user)}")
         merged = fetch(f"/search/issues?q={urllib.parse.quote(f'type:pr author:{user} is:merged')}")
-        return user, int(profile.get("public_repos", 0)), int(merged.get("total_count", 0))
+        return int(profile.get("public_repos", 0)), int(merged.get("total_count", 0))
     except Exception:
-        return user, 0, 0
+        return 0, 0
 
 
-def rounded(draw, box, radius, fill, outline=None, width=1):
-    draw.rounded_rectangle(box, radius=radius, fill=fill, outline=outline, width=width)
-
-
-def interpolate(a, b, amount):
+def lerp(a, b, amount):
     return a[0] + (b[0] - a[0]) * amount, a[1] + (b[1] - a[1]) * amount
 
 
-def build_frame(frame_no, user, repos, merged):
-    canvas = Image.new("RGBA", (WIDTH, HEIGHT), (249, 250, 252, 255))
-    draw = ImageDraw.Draw(canvas)
+def route_point(route, progress):
+    total = len(route)
+    index = int(progress * total) % total
+    amount = progress * total - int(progress * total)
+    return lerp(route[index], route[(index + 1) % total], amount)
 
-    # Very light technical grid
+
+def draw_icon(draw, stage, x, y, color):
+    if stage == "Memory":
+        for offset in (-7, 0, 7):
+            draw.line((x - 11, y + offset, x + 11, y + offset), fill=color, width=2)
+    elif stage == "Reasoning":
+        draw.line((x, y - 10, x, y + 2), fill=color, width=2)
+        draw.line((x, y - 3, x - 9, y - 10), fill=color, width=2)
+        draw.line((x, y - 3, x + 9, y - 10), fill=color, width=2)
+        for px, py in ((x, y + 5), (x - 10, y - 12), (x + 10, y - 12)):
+            draw.ellipse((px - 3, py - 3, px + 3, py + 3), outline=color, width=2)
+    elif stage == "Action":
+        draw.rounded_rectangle((x - 13, y - 10, x + 13, y + 10), radius=3, outline=color, width=2)
+        draw.text((x - 8, y - 8), ">_", font=load_font(FONT_MONO, 13), fill=color)
+    elif stage == "Evaluation":
+        draw.ellipse((x - 12, y - 12, x + 12, y + 12), outline=color, width=2)
+        draw.line((x - 6, y, x - 1, y + 5), fill=color, width=2)
+        draw.line((x - 1, y + 5, x + 8, y - 6), fill=color, width=2)
+    else:
+        draw.arc((x - 12, y - 12, x + 12, y + 12), 35, 205, fill=color, width=2)
+        draw.arc((x - 12, y - 12, x + 12, y + 12), 215, 385, fill=color, width=2)
+        draw.polygon([(x + 9, y - 11), (x + 12, y - 3), (x + 4, y - 5)], fill=color)
+
+
+def build_frame(frame_no, repos, merged):
+    image = Image.new("RGBA", (WIDTH, HEIGHT), (253, 252, 247, 255))
+    draw = ImageDraw.Draw(image)
+    title_font = load_font(FONT_BOLD, 21)
+    label_font = load_font(FONT_MONO, 12)
+    stage_font = load_font(FONT_BOLD, 14)
+    body_font = load_font(FONT_REGULAR, 11)
+    code_font = load_font(FONT_MONO, 13)
+
     for x in range(0, WIDTH, 22):
-        draw.line((x, 0, x, HEIGHT), fill=(226, 231, 240, 100), width=1)
+        draw.line((x, 0, x, HEIGHT), fill=(228, 232, 239, 135), width=1)
     for y in range(0, HEIGHT, 22):
-        draw.line((0, y, WIDTH, y), fill=(226, 231, 240, 100), width=1)
+        draw.line((0, y, WIDTH, y), fill=(228, 232, 239, 135), width=1)
 
-    title_font = font(FONT_BOLD, 22)
-    label_font = font(FONT_MONO, 13)
-    code_font = font(FONT_MONO, 14)
-    stage_font = font(FONT_BOLD, 14)
-    small_font = font(FONT_REGULAR, 11)
+    draw.text((28, 22), "OPEN SOURCE / AGENT LOOP", font=title_font, fill=(37, 55, 80, 255))
+    draw.text((630, 27), f"{merged} merged PRs  ·  {repos} repos", font=body_font, fill=(94, 112, 130, 255))
+    draw.text((28, 52), "A code snake moving through the Agent feedback loop", font=body_font, fill=(82, 101, 119, 255))
 
-    draw.text((28, 20), "OPEN SOURCE / AGENT LOOP", font=title_font, fill=(31, 41, 55, 255))
-    draw.text((620, 26), f"{merged} merged PRs  ·  {repos} repos", font=small_font, fill=(107, 114, 128, 255))
+    track = [(70, 128), (810, 128), (810, 215), (70, 215)]
+    for index in range(len(track)):
+        start = track[index]
+        end = track[(index + 1) % len(track)]
+        draw.line((*start, *end), fill=(171, 161, 239, 170) if index == 0 else (91, 170, 220, 150), width=2)
+    for x in (220, 370, 520, 670):
+        draw.polygon([(x, 124), (x + 8, 128), (x, 132)], fill=(126, 136, 191, 190))
+    draw.polygon([(440, 211), (432, 215), (440, 219)], fill=(126, 136, 191, 190))
 
-    # Terminal-like code panel
-    rounded(draw, (28, 58, 852, 208), 18, (12, 18, 32, 255), (71, 85, 105, 255), 1)
-    draw.ellipse((48, 76, 56, 84), fill=(248, 113, 113, 255))
-    draw.ellipse((62, 76, 70, 84), fill=(250, 204, 21, 255))
-    draw.ellipse((76, 76, 84, 84), fill=(74, 222, 128, 255))
-    draw.text((106, 72), "agent_loop.py", font=label_font, fill=(148, 163, 184, 255))
-
-    code_lines = [
-        ("memory", " = recall(\"agent_context\")", (167, 139, 250)),
-        ("plan", " = reason(memory)", (96, 165, 250)),
-        ("result", " = act(plan)", (45, 212, 191)),
-        ("score", " = evaluate(result)", (250, 204, 21)),
-        ("memory", " = feedback(score)", (74, 222, 128)),
-    ]
-    for index, (name, rest, color) in enumerate(code_lines):
-        y = 101 + index * 23
-        draw.text((58, y), f"{index + 1:02d}", font=code_font, fill=(71, 85, 105, 255))
-        draw.text((98, y), name, font=code_font, fill=(*color, 255))
-        draw.text((98 + int(draw.textlength(name, font=code_font)), y), rest, font=code_font, fill=(226, 232, 240, 255))
-
-    # A code snake running across the terminal lines
-    route = []
-    for x in range(125, 790, 18):
-        route.append((x, 113))
-    for y in range(113, 202, 18):
-        route.append((790, y))
-    for x in range(790, 125, -18):
-        route.append((x, 194))
-    for y in range(194, 113, -18):
-        route.append((125, y))
-    head = (frame_no * 2) % len(route)
-    for tail_index in range(18, -1, -1):
-        point = route[(head - tail_index) % len(route)]
-        alpha = 50 + int(190 * (1 - tail_index / 19))
-        color = (129, 140, 248, alpha) if tail_index % 2 else (45, 212, 191, alpha)
-        radius = 4 if tail_index else 7
-        draw.ellipse((point[0] - radius, point[1] - radius, point[0] + radius, point[1] + radius), fill=color)
-    head_point = route[head]
-    draw.ellipse((head_point[0] - 2, head_point[1] - 2, head_point[0] + 2, head_point[1] + 2), fill=(255, 255, 255, 255))
-
-    # Agent loop diagram
     stages = ["Memory", "Reasoning", "Action", "Evaluation", "Feedback"]
-    positions = [(92, 292), (260, 292), (428, 292), (596, 292), (764, 292)]
-    line_y = 276
-    colors = [(124, 58, 237), (37, 99, 235), (14, 165, 233), (13, 148, 136), (5, 150, 105)]
-    draw.line((92, line_y, 764, line_y), fill=(165, 180, 210, 255), width=2)
-    for index in range(len(positions) - 1):
-        x = positions[index][0] + 25
-        draw.polygon([(x, line_y - 4), (x + 8, line_y), (x, line_y + 4)], fill=(148, 163, 184, 255))
-    for (x, y), label, color in zip(positions, stages, colors):
-        draw.ellipse((x - 13, y - 13, x + 13, y + 13), fill=(239, 246, 255, 255), outline=(*color, 255), width=3)
+    positions = [(104, 128), (280, 128), (456, 128), (632, 128), (790, 128)]
+    colors = [(113, 74, 200), (42, 110, 190), (14, 157, 201), (10, 143, 132), (4, 143, 112)]
+    for stage, (x, y), color in zip(stages, positions, colors):
+        draw.ellipse((x - 14, y - 14, x + 14, y + 14), fill=(235, 245, 250, 240), outline=(*color, 255), width=2)
         draw.ellipse((x - 5, y - 5, x + 5, y + 5), fill=(*color, 255))
-        width = draw.textlength(label, font=stage_font)
-        draw.text((x - width / 2, y + 22), label, font=stage_font, fill=(31, 41, 55, 255))
-    travel = (frame_no % 30) / 29
-    if travel > 0.5:
-        travel = 1 - travel
-    travel *= 2
-    segment = min(3, int(travel * 4))
-    local = travel * 4 - segment
-    if segment >= 4:
-        segment, local = 3, 1
-    pulse = interpolate(positions[segment], positions[min(segment + 1, 4)], local)
-    draw.ellipse((pulse[0] - 8, pulse[1] - 8, pulse[0] + 8, pulse[1] + 8), fill=(255, 255, 255, 245), outline=(16, 185, 129, 255), width=3)
+        draw_icon(draw, stage, x, y - 36, color)
+        width = draw.textlength(stage, font=stage_font)
+        draw.text((x - width / 2, y + 25), stage, font=stage_font, fill=(37, 55, 80, 255))
 
-    draw.text((28, 334), "code snake · memory → reasoning → action → evaluation → feedback", font=small_font, fill=(107, 114, 128, 255))
-    return canvas.convert("RGB").convert("P", palette=Image.Palette.ADAPTIVE, colors=96)
+    flow_route = []
+    for x in range(70, 811, 8): flow_route.append((x, 128))
+    for y in range(136, 216, 8): flow_route.append((810, y))
+    for x in range(802, 69, -8): flow_route.append((x, 215))
+    for y in range(207, 127, -8): flow_route.append((70, y))
+    pulse = route_point(flow_route, (frame_no % 48) / 48)
+    draw.ellipse((pulse[0] - 8, pulse[1] - 8, pulse[0] + 8, pulse[1] + 8), fill=(255, 255, 255, 245), outline=(12, 145, 135, 255), width=3)
+
+    draw.rounded_rectangle((28, 244, 852, 302), radius=12, fill=(239, 246, 252, 245), outline=(192, 210, 226, 255), width=1)
+    draw.text((48, 256), "def agent_loop(memory):", font=code_font, fill=(77, 72, 155, 255))
+    draw.text((250, 256), "recall → reason → act → evaluate → feedback", font=code_font, fill=(62, 87, 106, 255))
+    draw.text((48, 278), "return memory.update(feedback)", font=code_font, fill=(11, 130, 110, 255))
+    snake_route = [(x, 287) for x in range(430, 790, 14)] + [(x, 287) for x in range(790, 430, -14)]
+    head = (frame_no * 2) % len(snake_route)
+    for tail in range(14, -1, -1):
+        x, y = snake_route[(head - tail) % len(snake_route)]
+        color = (130, 91, 220, 70 + int((14 - tail) / 14 * 170)) if tail % 2 else (16, 157, 143, 70 + int((14 - tail) / 14 * 170))
+        draw.rounded_rectangle((x - 5, y - 5, x + 5, y + 5), radius=3, fill=color)
+    x, y = snake_route[head]
+    draw.text((x - 6, y - 9), ">", font=label_font, fill=(25, 54, 92, 255))
+    draw.text((28, 314), "Mynkoh · Memory / Runtime / Evaluation / Open Source", font=body_font, fill=(94, 112, 130, 255))
+    return image.convert("RGB").convert("P", palette=Image.Palette.ADAPTIVE, colors=96)
 
 
 def main():
-    user, repos, merged = github_stats()
-    frames = [build_frame(frame_no, user, repos, merged) for frame_no in range(FRAME_COUNT)]
+    repos, merged = github_stats()
+    frames = [build_frame(frame, repos, merged) for frame in range(FRAMES)]
     frames[0].save(OUTPUT, save_all=True, append_images=frames[1:], duration=95, loop=0, disposal=2, optimize=True)
-    print(f"generated {OUTPUT} with {len(frames)} frames for {user}")
+    print(f"generated {OUTPUT} with {len(frames)} frames")
 
 
 if __name__ == "__main__":
