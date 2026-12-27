@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Xiao Hou · AI Agent · Backend / Full Stack" />
+  <img src="assets/mynkoh-hero.gif" width="100%" alt="Mynkoh animated profile banner" />
 </p>
 
 <p align="center">

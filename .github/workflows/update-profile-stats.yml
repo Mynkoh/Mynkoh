@@ -33,11 +33,16 @@ jobs:
           PROFILE_USER: ${{ github.repository_owner }}
         run: node scripts/generate-profile.mjs
 
-      - name: Generate dynamic hero
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PROFILE_USER: ${{ github.repository_owner }}
-        run: node scripts/generate-hero.mjs/generate-hero.mjs
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install image generation dependency
+        run: python -m pip install Pillow
+
+      - name: Generate animated hero
+        run: python scripts/generate-hero-gif.py
 
       - name: Commit profile artwork if changed
         run: |
