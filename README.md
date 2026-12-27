@@ -47,7 +47,7 @@
 <p align="center"><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-7.svg" alt="bytedance/deer-flow" /></a></p>
 <p align="center"><a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-8.svg" alt="Tencent-Hunyuan/Hy-Memory" /></a></p>
 
-<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-27 18:27（UTC+8）</sub>
+<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-27 18:34（UTC+8）</sub>
 <!-- PROFILE-STATS:END -->
 
 ## 🧩 贡献方向
