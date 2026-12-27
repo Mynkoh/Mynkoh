@@ -37,7 +37,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
-        run: node scripts/generate-hero.mjs
+        run: node scripts/generate-hero.mjs/generate-hero.mjs
 
       - name: Commit profile artwork if changed
         run: |
