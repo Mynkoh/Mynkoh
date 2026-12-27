@@ -20,7 +20,7 @@
 <rect x="0.5" y="0.5" width="879" height="247" rx="14" fill="var(--bg)" stroke="var(--div)"/>
 <rect x="32" y="35" width="10" height="10" rx="2" fill="var(--purple)"/>
 <text class="head" x="50" y="40" dominant-baseline="central">MERGED PULL REQUESTS</text>
-<text class="from" x="848" y="40" text-anchor="end" dominant-baseline="central">github.com/gouyu-hou</text>
+<text class="from" x="848" y="40" text-anchor="end" dominant-baseline="central">github.com/Mynkoh</text>
 <line class="div" x1="32" y1="58" x2="848" y2="58"/>
 <text class="big" x="32" y="102" dominant-baseline="central">105</text>
 <text class="bigUnit" x="138.4" y="102" dominant-baseline="central">↑ PR 已合并</text>
