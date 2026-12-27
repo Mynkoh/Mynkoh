@@ -26,6 +26,14 @@
   <img src="assets/stats-card.svg" width="100%" alt="已合并 Pull Requests 统计" />
 </p>
 
+<h3>动态 GitHub 活跃度</h3>
+
+<p align="center">
+  <img src="assets/github-metrics.svg" width="100%" alt="GitHub 动态活跃度、仓库和语言统计" />
+</p>
+
+<sub>GitHub Actions 每天自动生成，包含活跃度、社区数据、仓库数据和语言占比</sub>
+
 <h3>已合并的 Pull Requests</h3>
 
 <!-- PROFILE-STATS:START -->
@@ -46,24 +54,12 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      🧠 <strong>记忆与召回</strong><br>
-      关注记忆的写入边界、召回质量、跨来源结果合并，以及记忆内容如何真正进入 Agent 上下文。
-    </td>
-    <td width="50%" valign="top">
-      ⚙️ <strong>工具与运行时</strong><br>
-      关注工具权限、执行失败、任务恢复、上下文压缩和长任务中的状态一致性。
-    </td>
+    <td width="50%" valign="top">🧠 <strong>记忆与召回</strong><br>关注记忆的写入边界、召回质量、跨来源结果合并，以及记忆内容如何真正进入 Agent 上下文。</td>
+    <td width="50%" valign="top">⚙️ <strong>工具与运行时</strong><br>关注工具权限、执行失败、任务恢复、上下文压缩和长任务中的状态一致性。</td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      📈 <strong>追踪与评测</strong><br>
-      用执行轨迹、离线案例和可复现证据检查 Agent 的行为是否真的得到改进。
-    </td>
-    <td width="50%" valign="top">
-      🌱 <strong>工程实践</strong><br>
-      在真实项目中打磨后端服务、全栈产品和面向用户的 Agent 工作流。
-    </td>
+    <td width="50%" valign="top">📈 <strong>追踪与评测</strong><br>用执行轨迹、离线案例和可复现证据检查 Agent 的行为是否真的得到改进。</td>
+    <td width="50%" valign="top">🌱 <strong>工程实践</strong><br>在真实项目中打磨后端服务、全栈产品和面向用户的 Agent 工作流。</td>
   </tr>
 </table>
 
