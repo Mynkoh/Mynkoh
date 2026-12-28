@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="开源活动：已合并 106 个 PR，9 个上游仓库，93 个开放中 PR">
+<title>开源活动：已合并 106 个 PR，9 个上游仓库，93 个开放中 PR</title>
+<style>
+  text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
+  svg { --bg: #ffffff; --fg: #111827; --t2: #4b5563; --t3: #9ca3af; --div: #e5e7eb; --purple: #7c3aed; --track: #ede9fe; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg: #0d1117; --fg: #e6edf3; --t2: #b6bcc4; --t3: #7d8590; --div: #21262d; --purple: #a78bfa; --track: #2a2145; }
+  }
+  .head { fill: var(--purple); font-size: 12px; font-weight: 700; letter-spacing: 0.18em; }
+  .from { fill: var(--t3); font-size: 12px; font-weight: 500; }
+  .big { fill: var(--fg); font-size: 64px; font-weight: 800; }
+  .bigLabel { fill: var(--t2); font-size: 15px; font-weight: 600; }
+  .recent { fill: var(--purple); font-size: 16px; font-weight: 700; }
+  .sub { fill: var(--t2); font-size: 14px; font-weight: 500; }
+  .dotsLabel { fill: var(--t3); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; }
+  .dayLabel { fill: var(--t3); font-size: 11px; }
+  .rowsHead { fill: var(--t3); font-size: 11.5px; font-weight: 700; letter-spacing: 0.14em; }
+  .repo { fill: var(--fg); font-size: 15px; font-weight: 700; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .owner { fill: var(--t3); font-size: 11.5px; }
+  .count { fill: var(--fg); font-size: 16px; font-weight: 800; }
+  .stars { fill: var(--t3); font-size: 12.5px; }
+  .div { stroke: var(--div); stroke-width: 1; }
+</style>
+<rect x="0.5" y="0.5" width="879" height="489" rx="16" fill="var(--bg)" stroke="var(--div)"/>
+<rect x="32" y="32" width="10" height="10" rx="2" fill="var(--purple)"/>
+<text class="head" x="50" y="37" dominant-baseline="central">OPEN SOURCE ACTIVITY</text>
+<text class="from" x="848" y="37" text-anchor="end" dominant-baseline="central">github.com/Mynkoh</text>
+<text class="big" x="32" y="152">106</text>
+<text class="bigLabel" x="160" y="152">个 PR 已合并</text>
+<text class="recent" x="32" y="190">近 30 天 +84</text>
+<text class="sub" x="32" y="220">9 个上游仓库 · 93 个 PR 开放中</text>
+<line class="div" x1="372" y1="84" x2="372" y2="460"/>
+<text class="dotsLabel" x="32" y="312">近 30 天合并节奏</text>
+<circle cx="40.0" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="50.1" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="60.2" cy="348" r="3.3" fill="var(--purple)"/>
+<circle cx="70.3" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="80.4" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="90.5" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="100.6" cy="348" r="3.9" fill="var(--purple)"/>
+<circle cx="110.7" cy="348" r="3.3" fill="var(--purple)"/>
+<circle cx="120.8" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="130.9" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="141.0" cy="348" r="3.3" fill="var(--purple)"/>
+<circle cx="151.1" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="161.2" cy="348" r="4.4" fill="var(--purple)"/>
+<circle cx="171.3" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="181.4" cy="348" r="3.3" fill="var(--purple)"/>
+<circle cx="191.5" cy="348" r="4.4" fill="var(--purple)"/>
+<circle cx="201.6" cy="348" r="4.4" fill="var(--purple)"/>
+<circle cx="211.7" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="221.8" cy="348" r="3.3" fill="var(--purple)"/>
+<circle cx="231.9" cy="348" r="4.4" fill="var(--purple)"/>
+<circle cx="242.0" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="252.1" cy="348" r="1.5" fill="var(--div)"/>
+<circle cx="262.2" cy="348" r="4.4" fill="var(--purple)"/>
+<circle cx="272.3" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="282.4" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="292.5" cy="348" r="3.9" fill="var(--purple)"/>
+<circle cx="302.6" cy="348" r="3.9" fill="var(--purple)"/>
+<circle cx="312.7" cy="348" r="3.3" fill="var(--purple)"/>
+<circle cx="322.8" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="332.9" cy="348" r="3.3" fill="var(--purple)"/>
+<text class="dayLabel" x="40" y="378">11-29</text>
+<text class="dayLabel" x="332.9" y="378" text-anchor="end">12-28</text>
+<text class="rowsHead" x="404" y="88">MERGED PRS BY REPOSITORY</text>
+<text class="repo" x="404" y="128" dominant-baseline="central">teamai-cli</text>
+<text class="owner" x="512" y="128" dominant-baseline="central">Tencent</text>
+<rect x="592" y="123" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="123" width="168.0" height="10" rx="5" fill="var(--purple)" fill-opacity="1.00"/>
+<text class="count" x="778" y="128" dominant-baseline="central">34</text>
+<text class="stars" x="844" y="128" text-anchor="end" dominant-baseline="central">★ 6.1k</text>
+<text class="repo" x="404" y="168" dominant-baseline="central">EverOS</text>
+<text class="owner" x="473.6" y="168" dominant-baseline="central">EverMind-AI</text>
+<rect x="592" y="163" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="163" width="103.8" height="10" rx="5" fill="var(--purple)" fill-opacity="0.94"/>
+<text class="count" x="778" y="168" dominant-baseline="central">21</text>
+<text class="stars" x="844" y="168" text-anchor="end" dominant-baseline="central">★ 14.2k</text>
+<text class="repo" x="404" y="208" dominant-baseline="central">WeKnora</text>
+<text class="owner" x="483.2" y="208" dominant-baseline="central">Tencent</text>
+<rect x="592" y="203" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="203" width="79.1" height="10" rx="5" fill="var(--purple)" fill-opacity="0.88"/>
+<text class="count" x="778" y="208" dominant-baseline="central">16</text>
+<text class="stars" x="844" y="208" text-anchor="end" dominant-baseline="central">★ 40.1k</text>
+<text class="repo" x="404" y="248" dominant-baseline="central">linger</text>
+<text class="owner" x="473.6" y="248" dominant-baseline="central">simplexai-labs</text>
+<rect x="592" y="243" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="243" width="69.2" height="10" rx="5" fill="var(--purple)" fill-opacity="0.82"/>
+<text class="count" x="778" y="248" dominant-baseline="central">14</text>
+<text class="stars" x="844" y="248" text-anchor="end" dominant-baseline="central">★ 7.3k</text>
+<text class="repo" x="404" y="288" dominant-baseline="central">agentscope</text>
+<text class="owner" x="512" y="288" dominant-baseline="central">agentscope-ai</text>
+<rect x="592" y="283" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="283" width="29.6" height="10" rx="5" fill="var(--purple)" fill-opacity="0.76"/>
+<text class="count" x="778" y="288" dominant-baseline="central">6</text>
+<text class="stars" x="844" y="288" text-anchor="end" dominant-baseline="central">★ 38.1k</text>
+<text class="repo" x="404" y="328" dominant-baseline="central">openclaw</text>
+<text class="owner" x="492.8" y="328" dominant-baseline="central">openclaw</text>
+<rect x="592" y="323" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="323" width="24.7" height="10" rx="5" fill="var(--purple)" fill-opacity="0.70"/>
+<text class="count" x="778" y="328" dominant-baseline="central">5</text>
+<text class="stars" x="844" y="328" text-anchor="end" dominant-baseline="central">★ 396.9k</text>
+<text class="repo" x="404" y="368" dominant-baseline="central">pydantic-ai</text>
+<text class="owner" x="521.6" y="368" dominant-baseline="central">pydantic</text>
+<rect x="592" y="363" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="363" width="24.7" height="10" rx="5" fill="var(--purple)" fill-opacity="0.64"/>
+<text class="count" x="778" y="368" dominant-baseline="central">5</text>
+<text class="stars" x="844" y="368" text-anchor="end" dominant-baseline="central">★ 22.0k</text>
+<text class="repo" x="404" y="408" dominant-baseline="central">deer-flow</text>
+<text class="owner" x="502.4" y="408" dominant-baseline="central">bytedance</text>
+<rect x="592" y="403" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="403" width="14.8" height="10" rx="5" fill="var(--purple)" fill-opacity="0.58"/>
+<text class="count" x="778" y="408" dominant-baseline="central">3</text>
+<text class="stars" x="844" y="408" text-anchor="end" dominant-baseline="central">★ 86.8k</text>
+<text class="repo" x="404" y="448" dominant-baseline="central">Hy-Memory</text>
+<text class="owner" x="502.4" y="448" dominant-baseline="central">Tencent-Hunyuan</text>
+<rect x="592" y="443" width="168" height="10" rx="5" fill="var(--track)"/>
+<rect x="592" y="443" width="9.9" height="10" rx="5" fill="var(--purple)" fill-opacity="0.52"/>
+<text class="count" x="778" y="448" dominant-baseline="central">2</text>
+<text class="stars" x="844" y="448" text-anchor="end" dominant-baseline="central">★ 1.9k</text>
+</svg>
