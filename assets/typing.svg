@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="52" viewBox="0 0 760 52" role="img" aria-label="Building agents that remember, act, and learn from every trace.">
+  <title>Building agents that remember, act, and learn from every trace.</title>
+  <style>
+    text { fill: #111827; font: 600 23px "Nunito", "Segoe UI", "PingFang SC", Arial, sans-serif; letter-spacing: 0.01em; }
+    .kw { fill: #7c3aed; font-weight: 800; }
+    #cursor { fill: #7c3aed; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .kw { fill: #a78bfa; }
+      #cursor { fill: #a78bfa; }
+    }
+    @keyframes type {
+      0% { transform: scaleX(0); }
+      48%, 100% { transform: scaleX(1); }
+    }
+    @keyframes caret {
+      0% { transform: translateX(0); }
+      48%, 100% { transform: translateX(660px); }
+    }
+    @keyframes blink {
+      0%, 55% { opacity: 1; }
+      56%, 100% { opacity: 0; }
+    }
+    @keyframes fade {
+      0%, 92% { opacity: 1; }
+      97%, 100% { opacity: 0; }
+    }
+    #window { transform-origin: 50px 0; animation: type 7s steps(64, end) infinite; }
+    #caretMove { animation: caret 7s steps(64, end) infinite; }
+    #cursor { animation: blink 0.9s step-end infinite; }
+    #line { animation: fade 7s ease infinite; }
+  </style>
+  <defs>
+    <clipPath id="show"><rect id="window" x="50" y="0" width="660" height="52"/></clipPath>
+  </defs>
+  <g id="line">
+    <text x="380" y="34" text-anchor="middle" textLength="656" lengthAdjust="spacingAndGlyphs" clip-path="url(#show)">Building agents that <tspan class="kw">remember</tspan>, <tspan class="kw">act</tspan>, and <tspan class="kw">learn</tspan> from every trace.</text>
+    <g id="caretMove"><rect id="cursor" x="50" y="13" width="3" height="26" rx="1.5"/></g>
+  </g>
+</svg>
