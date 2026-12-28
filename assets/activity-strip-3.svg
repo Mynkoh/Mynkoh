@@ -40,7 +40,7 @@
 <circle cx="100.6" cy="348" r="3.9" fill="var(--purple)"/>
 <circle cx="110.7" cy="348" r="3.3" fill="var(--purple)"/>
 <circle cx="120.8" cy="348" r="1.5" fill="var(--div)"/>
-<circle cx="130.9" cy="348" r="5.2" fill="var(--purple)"/>
+<circle cx="130.9" cy="348" r="4.8" fill="var(--purple)"/>
 <circle cx="141.0" cy="348" r="3.3" fill="var(--purple)"/>
 <circle cx="151.1" cy="348" r="5.2" fill="var(--purple)"/>
 <circle cx="161.2" cy="348" r="4.4" fill="var(--purple)"/>
@@ -81,7 +81,7 @@
 <rect x="592" y="203" width="168" height="10" rx="5" fill="var(--track)"/>
 <rect x="592" y="203" width="79.1" height="10" rx="5" fill="var(--purple)" fill-opacity="0.88"/>
 <text class="count" x="778" y="208" dominant-baseline="central">16</text>
-<text class="stars" x="844" y="208" text-anchor="end" dominant-baseline="central">★ 40.1k</text>
+<text class="stars" x="844" y="208" text-anchor="end" dominant-baseline="central">★ 40.2k</text>
 <text class="repo" x="404" y="248" dominant-baseline="central">linger</text>
 <text class="owner" x="473.6" y="248" dominant-baseline="central">simplexai-labs</text>
 <rect x="592" y="243" width="168" height="10" rx="5" fill="var(--track)"/>
@@ -111,7 +111,7 @@
 <rect x="592" y="403" width="168" height="10" rx="5" fill="var(--track)"/>
 <rect x="592" y="403" width="14.8" height="10" rx="5" fill="var(--purple)" fill-opacity="0.58"/>
 <text class="count" x="778" y="408" dominant-baseline="central">3</text>
-<text class="stars" x="844" y="408" text-anchor="end" dominant-baseline="central">★ 86.8k</text>
+<text class="stars" x="844" y="408" text-anchor="end" dominant-baseline="central">★ 86.9k</text>
 <text class="repo" x="404" y="448" dominant-baseline="central">Hy-Memory</text>
 <text class="owner" x="502.4" y="448" dominant-baseline="central">Tencent-Hunyuan</text>
 <rect x="592" y="443" width="168" height="10" rx="5" fill="var(--track)"/>
