@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/mynkoh-hero.gif" width="100%" alt="Mynkoh animated profile banner" />
+  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/mynkoh-hero.gif" width="100%" alt="Mynkoh animated profile banner" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 <h3>动态开源活动</h3>
 
 <p align="center">
-  <img src="assets/agent-activity.gif" width="100%" alt="代码贪吃蛇和 Agent 反馈循环动画" />
+  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/agent-activity.gif" width="100%" alt="代码贪吃蛇和 Agent 反馈循环动画" />
 </p>
 
 <sub>GitHub Actions 自动生成，展示代码流动和 Agent 的 Memory → Reasoning → Action → Evaluation → Feedback 循环</sub>
