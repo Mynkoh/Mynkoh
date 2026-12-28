@@ -1,9 +1,17 @@
 <p align="center">
-  <img src="./assets/banner-static.gif?v=202612281626" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.gif?v=202612281647" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-static.gif?v=202612281626" />
+    <img src="./assets/banner-static.gif?v=202612281626" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
+  </picture>
 </p>
 
 <p align="center">
   <img src="./assets/typing.svg" alt="Building agents that remember, act, and learn from every trace." />
+</p>
+
+<p align="center">
+  <sub>Undergraduate (Class of 2027) building AI agents — memory, tooling &amp; runtime, trace &amp; evaluation. Active contributor to TeamAI CLI, EverOS, WeKnora, Linger, AgentScope, OpenClaw, Pydantic AI and DeerFlow.</sub>
 </p>
 
 <p align="center">
@@ -56,18 +64,12 @@
 <p align="center"><img src="./assets/activity-strip-head.svg?v=202612280658" width="94%" align="top" alt="开源活动：已合并 PR 总览" /><a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-0.svg?v=202612280658" width="94%" align="top" alt="Tencent/teamai-cli：34 个已合并 PR，点击查看" /></a><a href="https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-1.svg?v=202612280658" width="94%" align="top" alt="EverMind-AI/EverOS：21 个已合并 PR，点击查看" /></a><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-2.svg?v=202612280658" width="94%" align="top" alt="Tencent/WeKnora：16 个已合并 PR，点击查看" /></a><a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-3.svg?v=202612280658" width="94%" align="top" alt="simplexai-labs/linger：14 个已合并 PR，点击查看" /></a><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-4.svg?v=202612280658" width="94%" align="top" alt="agentscope-ai/agentscope：6 个已合并 PR，点击查看" /></a><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-5.svg?v=202612280658" width="94%" align="top" alt="openclaw/openclaw：5 个已合并 PR，点击查看" /></a><a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-6.svg?v=202612280658" width="94%" align="top" alt="pydantic/pydantic-ai：5 个已合并 PR，点击查看" /></a><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-7.svg?v=202612280658" width="94%" align="top" alt="bytedance/deer-flow：3 个已合并 PR，点击查看" /></a><a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-8.svg?v=202612280658" width="94%" align="top" alt="Tencent-Hunyuan/Hy-Memory：2 个已合并 PR，点击查看" /></a><img src="./assets/activity-strip-foot.svg?v=202612280658" width="94%" align="top" alt="" /></p>
 <!-- PROFILE-ROWS:END -->
 
-## 🧩 贡献方向
+## 🧩 最近在解决的问题
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">🧠 <strong>记忆与召回</strong><br>关注记忆的写入边界、召回质量、跨来源结果合并，以及记忆内容如何真正进入 Agent 上下文。</td>
-    <td width="50%" valign="top">⚙️ <strong>工具与运行时</strong><br>关注工具权限、执行失败、任务恢复、上下文压缩和长任务中的状态一致性。</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">📈 <strong>追踪与评测</strong><br>用执行轨迹、离线案例和可复现证据检查 Agent 的行为是否真的得到改进。</td>
-    <td width="50%" valign="top">🌱 <strong>工程实践</strong><br>在真实项目中打磨后端服务、全栈产品和面向用户的 Agent 工作流。</td>
-  </tr>
-</table>
+- **记忆何时该写、何时该忘**　让 Agent 的长期记忆有边界：写入有门槛，召回可解释，过期能清理。
+- **工具失败后如何恢复**　任务中断、工具报错、上下文压缩之后，Agent 还能接着把事情做完，而不是从头再来。
+- **用轨迹评测代替感觉**　把每一次执行变成可复现的 trace，用离线评测验证改动到底有没有变好。
+- **贡献如何被上游接受**　小步提交、附带测试与复现说明，让 PR 更容易被维护者合并。
 
 ## 🚀 项目实践
 
