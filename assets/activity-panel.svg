@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="368" viewBox="0 0 880 368" role="img" aria-label="开源活动：已合并 105 个 PR，9 个上游仓库，94 个开放中 PR">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="368" viewBox="0 0 880 368" role="img" aria-label="开源活动：已合并 106 个 PR，9 个上游仓库，93 个开放中 PR">
 <title>Mynkoh · 开源活动</title>
-<desc>已合并 105 个上游 PR，近 30 天新增 83 个，开放中 94 个。</desc>
+<desc>已合并 106 个上游 PR，近 30 天新增 84 个，开放中 93 个。</desc>
 <style>
   text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
   svg { --bg: #ffffff; --fg: #111827; --t2: #4b5563; --t3: #9ca3af; --div: #e5e7eb; --purple: #7c3aed; --track: #ede9fe; }
@@ -26,10 +26,10 @@
 <text class="head" x="50" y="40" dominant-baseline="central">OPEN SOURCE ACTIVITY</text>
 <text class="from" x="848" y="40" text-anchor="end" dominant-baseline="central">github.com/Mynkoh</text>
 <line class="div" x1="32" y1="58" x2="848" y2="58"/>
-<text class="big" x="32" y="128">105</text>
+<text class="big" x="32" y="128">106</text>
 <text class="bigLabel" x="158" y="128">个 PR 已合并</text>
-<text class="recent" x="32" y="162">近 30 天 +83</text>
-<text class="sub" x="32" y="190">9 个上游仓库 · 94 个 PR 开放中</text>
+<text class="recent" x="32" y="162">近 30 天 +84</text>
+<text class="sub" x="32" y="190">9 个上游仓库 · 93 个 PR 开放中</text>
 <text class="dotsLabel" x="32" y="258">近 30 天合并节奏</text>
 <circle cx="38.0" cy="292" r="1.4" fill="var(--div)"/>
 <circle cx="46.2" cy="292" r="4.6" fill="var(--purple)"/>
@@ -60,7 +60,7 @@
 <circle cx="251.2" cy="292" r="3.7" fill="var(--purple)"/>
 <circle cx="259.4" cy="292" r="3.1" fill="var(--purple)"/>
 <circle cx="267.6" cy="292" r="4.6" fill="var(--purple)"/>
-<circle cx="275.8" cy="292" r="1.4" fill="var(--div)"/>
+<circle cx="275.8" cy="292" r="3.1" fill="var(--purple)"/>
 <text class="dayLabel" x="32" y="318">11-29</text>
 <text class="dayLabel" x="275.79999999999995" y="318" text-anchor="end">12-28</text>
 <line class="div" x1="302" y1="84" x2="302" y2="336"/>
@@ -86,8 +86,8 @@
 <text class="repo" x="332" y="203" dominant-baseline="central">linger</text>
 <text class="owner" x="398.4" y="203" dominant-baseline="central">simplexai-labs</text>
 <rect x="540" y="198" width="210" height="10" rx="5" fill="var(--track)"/>
-<rect x="540" y="198" width="80.3" height="10" rx="5" fill="var(--purple)" fill-opacity="0.79"/>
-<text class="count" x="764" y="203" dominant-baseline="central">13</text>
+<rect x="540" y="198" width="86.5" height="10" rx="5" fill="var(--purple)" fill-opacity="0.79"/>
+<text class="count" x="764" y="203" dominant-baseline="central">14</text>
 <text class="stars" x="848" y="203" text-anchor="end" dominant-baseline="central">★ 7.3k</text>
 <text class="repo" x="332" y="230" dominant-baseline="central">agentscope</text>
 <text class="owner" x="436" y="230" dominant-baseline="central">agentscope-ai</text>
@@ -112,7 +112,7 @@
 <rect x="540" y="306" width="210" height="10" rx="5" fill="var(--track)"/>
 <rect x="540" y="306" width="18.5" height="10" rx="5" fill="var(--purple)" fill-opacity="0.51"/>
 <text class="count" x="764" y="311" dominant-baseline="central">3</text>
-<text class="stars" x="848" y="311" text-anchor="end" dominant-baseline="central">★ 86.8k</text>
+<text class="stars" x="848" y="311" text-anchor="end" dominant-baseline="central">★ 86.9k</text>
 <text class="repo" x="332" y="338" dominant-baseline="central">Hy-Memory</text>
 <text class="owner" x="426.6" y="338" dominant-baseline="central">Tencent-Hunyuan</text>
 <rect x="540" y="333" width="210" height="10" rx="5" fill="var(--track)"/>
