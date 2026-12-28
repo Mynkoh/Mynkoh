@@ -35,7 +35,7 @@
 </p>
 
 <!-- PROFILE-STATS:START -->
-**腾讯系 52** · EverOS 21 · 其他社区 19 · Linger 14　<sub>公开上游仓库 · 每天北京时间 23:00 自动刷新 · 更新于 2026-12-28 13:21（UTC+8）</sub>
+**腾讯系 52** · EverOS 21 · 其他社区 19 · Linger 14　<sub>公开上游仓库 · 每天北京时间 23:00 自动刷新 · 更新于 2026-12-28 13:28（UTC+8）</sub>
 <!-- PROFILE-STATS:END -->
 
 <p align="center">
@@ -47,19 +47,7 @@
 </p>
 
 <!-- PROFILE-ROWS:START -->
-<p align="center">
-<img src="./assets/activity-strip-head.svg" width="100%" alt="开源活动：已合并 PR 总览" /><br>
-<a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-0.svg" width="100%" alt="Tencent/teamai-cli：34 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-1.svg" width="100%" alt="EverMind-AI/EverOS：21 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-2.svg" width="100%" alt="Tencent/WeKnora：16 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-3.svg" width="100%" alt="simplexai-labs/linger：14 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-4.svg" width="100%" alt="agentscope-ai/agentscope：6 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-5.svg" width="100%" alt="openclaw/openclaw：5 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-6.svg" width="100%" alt="pydantic/pydantic-ai：5 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-7.svg" width="100%" alt="bytedance/deer-flow：3 个已合并 PR，点击查看" /></a><br>
-<a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-8.svg" width="100%" alt="Tencent-Hunyuan/Hy-Memory：2 个已合并 PR，点击查看" /></a><br>
-<img src="./assets/activity-strip-foot.svg" width="100%" alt="" />
-</p>
+<p align="center"><img src="./assets/activity-strip-head.svg" width="94%" align="top" alt="开源活动：已合并 PR 总览" /><a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-0.svg" width="94%" align="top" alt="Tencent/teamai-cli：34 个已合并 PR，点击查看" /></a><a href="https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-1.svg" width="94%" align="top" alt="EverMind-AI/EverOS：21 个已合并 PR，点击查看" /></a><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-2.svg" width="94%" align="top" alt="Tencent/WeKnora：16 个已合并 PR，点击查看" /></a><a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-3.svg" width="94%" align="top" alt="simplexai-labs/linger：14 个已合并 PR，点击查看" /></a><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-4.svg" width="94%" align="top" alt="agentscope-ai/agentscope：6 个已合并 PR，点击查看" /></a><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-5.svg" width="94%" align="top" alt="openclaw/openclaw：5 个已合并 PR，点击查看" /></a><a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-6.svg" width="94%" align="top" alt="pydantic/pydantic-ai：5 个已合并 PR，点击查看" /></a><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-7.svg" width="94%" align="top" alt="bytedance/deer-flow：3 个已合并 PR，点击查看" /></a><a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-8.svg" width="94%" align="top" alt="Tencent-Hunyuan/Hy-Memory：2 个已合并 PR，点击查看" /></a><img src="./assets/activity-strip-foot.svg" width="94%" align="top" alt="" /></p>
 <!-- PROFILE-ROWS:END -->
 
 ## 🧩 贡献方向
