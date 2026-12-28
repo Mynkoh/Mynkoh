@@ -32,7 +32,7 @@
 
 我也持续向 TeamAI CLI、EverOS、WeKnora、Linger、AgentScope、OpenClaw、Pydantic AI、DeerFlow 和 Hy-Memory 等 AI 开源项目贡献代码，关注 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**。
 
-目前我正在做 **[SupMemory](https://SupMemory.com)**——一个 AI 记忆系统，把文档、数据库和应用事件统一成一层可治理的记忆，让 Agent 能召回正确的上下文、给出带引用的回答，并且每一次召回都受权限约束、可审计。这也是我把 Agent Memory 方向的实践做成产品的一次尝试。
+目前我正在做 **[SupMemory](https://SupMemory.com)**——一个专为 Agent 打造的记忆系统。它关心的是记忆本身：什么值得记住、记忆如何组织与更新、需要时如何准确召回、过时的记忆如何遗忘，让 Agent 不再每次从零开始，而是带着经验持续进化。这也是我把 Agent Memory 方向的实践做成产品的一次尝试。
 
 代码之外，我也很喜欢踢足球。我的偶像是 **Messi**——不只是因为他的天赋，更因为他几十年如一日的专注、热爱和把一件事做到极致的长期主义，这也是我想带进 Agent 工程里的态度。如果你也喜欢足球、关注 AI Agent，或者恰好和我同频，欢迎发邮件到 [gouyuhou@gmail.com](mailto:gouyuhou@gmail.com) 与我交流，聊技术、聊比赛，都可以。
 
@@ -79,8 +79,8 @@
   <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://SupMemory.com">SupMemory</a>　<sub>正在做</sub></h3>
-      <p>AI 记忆基础设施：把文档、数据库与应用事件统一成一层可治理的记忆，支持权限感知的召回、带引用的回答与全程审计，让每个 AI 系统都有一份可信的记忆。</p>
-      <p><sub>Agent Memory · Memory Graph · Permission-aware Recall · Citations · Audit</sub></p>
+      <p>为 Agent 打造的记忆系统：决定什么值得记住、记忆如何组织与更新、需要时如何准确召回、过时记忆如何遗忘，让 Agent 带着经验持续进化，而不是每次从零开始。</p>
+      <p><sub>Agent Memory · 记忆写入 · 组织与更新 · 召回 · 遗忘</sub></p>
     </td>
   </tr>
   <tr>
