@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="开源活动：已合并 106 个 PR，9 个上游仓库，93 个开放中 PR">
+<title>Mynkoh · 开源活动</title>
+<desc>已合并 106 个上游 PR，近 30 天新增 84 个，开放中 93 个。</desc>
+<style>
+  text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
+  svg { --bg: #ffffff; --fg: #111827; --t2: #4b5563; --t3: #9ca3af; --div: #e5e7eb; --purple: #7c3aed; --track: #ede9fe; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg: #0d1117; --fg: #e6edf3; --t2: #b6bcc4; --t3: #7d8590; --div: #21262d; --purple: #a78bfa; --track: #2a2145; }
+  }
+  .head { fill: var(--purple); font-size: 12px; font-weight: 700; letter-spacing: 0.18em; }
+  .from { fill: var(--t3); font-size: 12px; font-weight: 500; }
+  .big { fill: var(--fg); font-size: 60px; font-weight: 800; }
+  .bigLabel { fill: var(--t2); font-size: 15px; font-weight: 600; }
+  .recent { fill: var(--purple); font-size: 15px; font-weight: 700; }
+  .sub { fill: var(--t2); font-size: 13.5px; font-weight: 500; }
+  .dotsLabel { fill: var(--t3); font-size: 11.5px; font-weight: 600; letter-spacing: 0.08em; }
+  .dayLabel { fill: var(--t3); font-size: 11px; }
+  .div { stroke: var(--div); stroke-width: 1; }
+</style>
+<rect x="0.5" y="0.5" width="879" height="195" rx="14" fill="var(--bg)" stroke="var(--div)"/>
+<rect x="32" y="35" width="10" height="10" rx="2" fill="var(--purple)"/>
+<text class="head" x="50" y="40" dominant-baseline="central">OPEN SOURCE ACTIVITY</text>
+<text class="from" x="848" y="40" text-anchor="end" dominant-baseline="central">github.com/Mynkoh</text>
+<line class="div" x1="32" y1="58" x2="848" y2="58"/>
+<text class="big" x="32" y="126">106</text>
+<text class="bigLabel" x="152" y="126">个 PR 已合并</text>
+<text class="recent" x="32" y="158">近 30 天 +84</text>
+<text class="sub" x="150" y="158">9 个上游仓库 · 93 个 PR 开放中</text>
+<line class="div" x1="336" y1="82" x2="336" y2="168"/>
+<text class="dotsLabel" x="372" y="94">近 30 天合并节奏</text>
+<circle cx="372.0" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="388.2" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="404.4" cy="128" r="3.9" fill="var(--purple)"/>
+<circle cx="420.6" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="436.8" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="453.0" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="469.2" cy="128" r="4.7" fill="var(--purple)"/>
+<circle cx="485.4" cy="128" r="3.9" fill="var(--purple)"/>
+<circle cx="501.6" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="517.8" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="534.0" cy="128" r="3.9" fill="var(--purple)"/>
+<circle cx="550.2" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="566.4" cy="128" r="5.3" fill="var(--purple)"/>
+<circle cx="582.6" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="598.8" cy="128" r="3.9" fill="var(--purple)"/>
+<circle cx="615.0" cy="128" r="5.3" fill="var(--purple)"/>
+<circle cx="631.2" cy="128" r="5.3" fill="var(--purple)"/>
+<circle cx="647.4" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="663.6" cy="128" r="3.9" fill="var(--purple)"/>
+<circle cx="679.8" cy="128" r="5.3" fill="var(--purple)"/>
+<circle cx="696.0" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="712.2" cy="128" r="1.8" fill="var(--div)"/>
+<circle cx="728.4" cy="128" r="5.3" fill="var(--purple)"/>
+<circle cx="744.6" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="760.8" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="777.0" cy="128" r="4.7" fill="var(--purple)"/>
+<circle cx="793.2" cy="128" r="4.7" fill="var(--purple)"/>
+<circle cx="809.4" cy="128" r="3.9" fill="var(--purple)"/>
+<circle cx="825.6" cy="128" r="6.4" fill="var(--purple)"/>
+<circle cx="841.8" cy="128" r="3.9" fill="var(--purple)"/>
+<text class="dayLabel" x="372" y="160">11-29</text>
+<text class="dayLabel" x="841.8" y="160" text-anchor="end">12-28</text>
+</svg>
