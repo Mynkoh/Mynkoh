@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="46" viewBox="0 0 880 46" role="img" aria-label="openclaw/openclaw：5 个已合并 PR，点击查看">
+<title>openclaw/openclaw · 5 个已合并 PR</title>
+<style>
+  text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
+  svg { --bg: #ffffff; --fg: #111827; --t2: #4b5563; --t3: #9ca3af; --div: #e5e7eb; --purple: #7c3aed; --track: #ede9fe; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg: #0d1117; --fg: #e6edf3; --t2: #b6bcc4; --t3: #7d8590; --div: #21262d; --purple: #a78bfa; --track: #2a2145; }
+  }
+  .repo { fill: var(--fg); font-size: 15px; font-weight: 700; font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .owner { fill: var(--t3); font-size: 12px; }
+  .count { fill: var(--purple); font-size: 16px; font-weight: 800; }
+  .unit { fill: var(--t2); font-size: 12.5px; font-weight: 600; }
+  .stars { fill: var(--t3); font-size: 12.5px; }
+  .arrow { fill: var(--purple); font-size: 15px; font-weight: 700; }
+</style>
+<rect x="0.5" y="0.5" width="879" height="45" rx="11" fill="var(--bg)" stroke="var(--div)"/>
+<rect x="0" y="10" width="4" height="26" rx="2" fill="var(--purple)" fill-opacity="0.65"/>
+<text class="repo" x="24" y="23" dominant-baseline="central">openclaw</text>
+<text class="owner" x="110.8" y="23" dominant-baseline="central">openclaw</text>
+<rect x="438" y="18" width="252" height="10" rx="5" fill="var(--track)"/>
+<rect x="438" y="18" width="37.1" height="10" rx="5" fill="var(--purple)" fill-opacity="0.65"/>
+<text class="count" x="706" y="23" dominant-baseline="central">5</text>
+<text class="unit" x="721" y="23" dominant-baseline="central">PR</text>
+<text class="stars" x="828" y="23" text-anchor="end" dominant-baseline="central">★ 396.9k</text>
+<text class="arrow" x="852" y="23" text-anchor="middle" dominant-baseline="central">↗</text>
+</svg>
