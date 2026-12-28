@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="80" viewBox="0 0 286 80" role="img" aria-label="已合并 PR 105">
+<title>已合并 PR 105</title>
+<style>
+  text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
+  svg { --bg: #ffffff; --fg: #111827; --t2: #4b5563; --t3: #9ca3af; --div: #e5e7eb; --purple: #7c3aed; --track: #ede9fe; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg: #0d1117; --fg: #e6edf3; --t2: #b6bcc4; --t3: #7d8590; --div: #21262d; --purple: #a78bfa; --track: #2a2145; }
+  }
+  .en { fill: var(--purple); font-size: 10.5px; font-weight: 700; letter-spacing: 0.16em; }
+  .num { fill: var(--fg); font-size: 34px; font-weight: 800; }
+  .label { fill: var(--t2); font-size: 14px; font-weight: 600; }
+</style>
+<rect x="0.5" y="0.5" width="285" height="79" rx="14" fill="var(--bg)" stroke="var(--div)"/>
+<rect x="0" y="14" width="4" height="52" rx="2" fill="var(--purple)"/>
+<text class="en" x="22" y="27">MERGED PRS</text>
+<text class="num" x="22" y="64">105</text>
+<text class="label" x="95" y="64">已合并 PR</text>
+<circle cx="222" cy="22" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="236" cy="22" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="250" cy="22" r="1.8" fill="var(--purple)" fill-opacity="0.25"/>
+<circle cx="264" cy="22" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="222" cy="36" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="236" cy="36" r="1.8" fill="var(--purple)" fill-opacity="0.25"/>
+<circle cx="250" cy="36" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="264" cy="36" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="222" cy="50" r="1.8" fill="var(--purple)" fill-opacity="0.25"/>
+<circle cx="236" cy="50" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="250" cy="50" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
+<circle cx="264" cy="50" r="1.8" fill="var(--purple)" fill-opacity="0.25"/>
+</svg>
