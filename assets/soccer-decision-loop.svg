@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 288" width="820" height="288" role="img" aria-labelledby="title">
+  <title id="title">Agent thinking comes from life. So does soccer. — Scan (Perceive), Read (Plan), Act (Execute), Verify (Eval), Adapt (Loop)</title>
+  <defs>
+    <clipPath id="pitch-clip">
+      <rect x="8" y="8" width="804" height="272" rx="20"/>
+    </clipPath>
+    <linearGradient id="turf-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eaf6ee"/>
+      <stop offset="50%" stop-color="#e0f1e6"/>
+      <stop offset="100%" stop-color="#d7ece0"/>
+    </linearGradient>
+    <linearGradient id="turf-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172a22"/>
+      <stop offset="50%" stop-color="#1b3128"/>
+      <stop offset="100%" stop-color="#14251e"/>
+    </linearGradient>
+    <linearGradient id="pass-lane-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b6cf6"/>
+      <stop offset="48%" stop-color="#2e86de"/>
+      <stop offset="100%" stop-color="#16a085"/>
+    </linearGradient>
+    <linearGradient id="pass-lane-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbb4ff"/>
+      <stop offset="48%" stop-color="#6cc4ff"/>
+      <stop offset="100%" stop-color="#69f0c8"/>
+    </linearGradient>
+    <path id="track" pathLength="100" d="M118 76H702a42 42 0 0 1 0 84H118a42 42 0 0 1 0 -84Z"/>
+    <path id="arrow" d="m-4.2-4.2 4.4 4.2-4.4 4.2" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+
+  <style>
+    svg { color: #1d6ec9; }
+    .turf-fill { fill: url(#turf-light); }
+    .turf-frame { stroke: #b4d9c1; stroke-opacity: .95; }
+    .stripe { fill: #cbe6d5; opacity: .45; }
+    .chalk { fill: none; stroke: #ffffff; stroke-width: 1.5; opacity: .82; }
+    .chalk-fill { fill: #ffffff; opacity: .92; }
+    .lane-glow { stroke: url(#pass-lane-light); opacity: .14; }
+    .lane-main { stroke: url(#pass-lane-light); opacity: .82; }
+    .lane-dash { stroke: #1a332a; opacity: .10; }
+    .pin-bg { fill: #ffffff; }
+    .ball-bg { fill: #ffffff; stroke: #1e293b; stroke-width: 1.25; }
+    .ball-seam { fill: #1e293b; stroke: #1e293b; }
+    .act-ball-bg { fill: #ffffff; fill-opacity: .92; }
+    .scan { color: #7048d6; }
+    .adapt { color: #0e8a6d; }
+    .label { fill: #1a332a; font: 700 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; text-anchor: middle; letter-spacing: .01em; }
+    .sublabel { fill: #446658; font: 500 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; text-anchor: middle; letter-spacing: .05em; }
+    .tagline { fill: #12291f; font: 700 20.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; letter-spacing: .01em; }
+    .glyph { fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }
+    .glyph-fill { fill: currentColor; stroke: none; }
+
+    /* Punchy rhythm-game "pop" hit animations synced to 6.8s ball loop */
+    .pin-pop { transform-box: fill-box; transform-origin: center; animation: pin-hit 6.8s ease-out infinite; }
+    .ripple { fill: none; stroke: currentColor; stroke-width: 2.6; opacity: 0; transform-box: fill-box; transform-origin: center; animation: hit-ripple 6.8s ease-out infinite; }
+    .ripple-2 { fill: none; stroke: currentColor; stroke-width: 1.2; opacity: 0; transform-box: fill-box; transform-origin: center; animation: hit-ripple-2 6.8s ease-out infinite; }
+    .glyph-pop { transform-box: fill-box; transform-origin: center; animation: icon-hit 6.8s ease-out infinite; }
+
+    @keyframes pin-hit {
+      0% { transform: scale(1.40); }
+      2.0% { transform: scale(.90); }
+      3.8% { transform: scale(1.08); }
+      5.4% { transform: scale(.98); }
+      6.8%, 98.8%, 100% { transform: scale(1); }
+    }
+    @keyframes hit-ripple {
+      0% { transform: scale(.82); opacity: .95; stroke-width: 2.6; }
+      6.6% { transform: scale(2.35); opacity: 0; stroke-width: .5; }
+      6.8%, 100% { transform: scale(.82); opacity: 0; stroke-width: 0; }
+    }
+    @keyframes hit-ripple-2 {
+      0% { transform: scale(.92); opacity: .48; stroke-width: 1.2; }
+      6.6% { transform: scale(2.65); opacity: 0; stroke-width: .25; }
+      6.8%, 100% { transform: scale(.92); opacity: 0; stroke-width: 0; }
+    }
+    @keyframes icon-hit {
+      0% { transform: translateY(-4px) scale(1.16); }
+      2.6% { transform: translateY(0) scale(.97); }
+      4.8% { transform: translateY(-1px) scale(1.03); }
+      6.8%, 98.8%, 100% { transform: translateY(0) scale(1); }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg { color: #86ccff; }
+      .turf-fill { fill: url(#turf-dark); }
+      .turf-frame { stroke: #73ebd0; stroke-opacity: .22; }
+      .stripe { fill: #ffffff; opacity: .035; }
+      .chalk { stroke: #d6eee4; opacity: .22; stroke-width: 1.25; }
+      .chalk-fill { fill: #d6eee4; opacity: .30; }
+      .lane-glow { stroke: url(#pass-lane-dark); opacity: .18; }
+      .lane-main { stroke: url(#pass-lane-dark); opacity: .90; }
+      .lane-dash { stroke: #ffffff; opacity: .26; }
+      .pin-bg { fill: #15261f; }
+      .ball-bg { fill: #ffffff; stroke: #0f251c; }
+      .ball-seam { fill: #142a21; stroke: #142a21; }
+      .act-ball-bg { fill: #15261f; fill-opacity: .65; }
+      .scan { color: #cbb4ff; }
+      .adapt { color: #73ebd0; }
+      .label { fill: #edf6f2; }
+      .sublabel { fill: #9cc0b0; }
+      .tagline { fill: #e4f4ed; }
+    }
+    @media (max-width: 560px) {
+      .label { font-size: 18px; }
+      .sublabel { font-size: 12.5px; }
+      .tagline { font-size: 22px; }
+      .glyph { stroke-width: 2.2; }
+    }
+  </style>
+
+  <!-- Soft Pastel Sage Soccer Pitch Background -->
+  <g clip-path="url(#pitch-clip)">
+    <rect x="8" y="8" width="804" height="272" class="turf-fill"/>
+    <rect x="8.0" y="8" width="80.4" height="272" class="stripe"/>
+    <rect x="168.8" y="8" width="80.4" height="272" class="stripe"/>
+    <rect x="329.6" y="8" width="80.4" height="272" class="stripe"/>
+    <rect x="490.4" y="8" width="80.4" height="272" class="stripe"/>
+    <rect x="651.2" y="8" width="80.4" height="272" class="stripe"/>
+
+    <!-- Crisp Chalk-White Tactical Pitch Markings -->
+    <rect x="24" y="20" width="772" height="198" rx="7" class="chalk"/>
+    <!-- Halfway line & center circle -->
+    <line x1="410" y1="20" x2="410" y2="218" class="chalk"/>
+    <circle cx="410" cy="119" r="38" class="chalk"/>
+    <circle cx="410" cy="119" r="2.8" class="chalk-fill"/>
+    <!-- Left penalty box, 6-yard box, spot & arc -->
+    <rect x="24" y="64" width="76" height="110" class="chalk"/>
+    <rect x="24" y="89" width="26" height="60" class="chalk"/>
+    <circle cx="78" cy="119" r="2.2" class="chalk-fill"/>
+    <path d="M100 99a26 26 0 0 1 0 40" class="chalk"/>
+    <!-- Right penalty box, 6-yard box, spot & arc -->
+    <rect x="720" y="64" width="76" height="110" class="chalk"/>
+    <rect x="770" y="89" width="26" height="60" class="chalk"/>
+    <circle cx="742" cy="119" r="2.2" class="chalk-fill"/>
+    <path d="M720 99a26 26 0 0 0 0 40" class="chalk"/>
+    <!-- Corner arcs -->
+    <path d="M34 20a10 10 0 0 1-10 10M786 20a10 10 0 0 0 10 10M34 218a10 10 0 0 0-10-10M786 218a10 10 0 0 1 10-10" class="chalk"/>
+  </g>
+  <rect x="8" y="8" width="804" height="272" rx="20" fill="none" stroke-width="1.2" class="turf-frame"/>
+
+  <!-- Luminous Pill-Shaped Passing Lane Loop -->
+  <use href="#track" fill="none" stroke-width="6.5" class="lane-glow"/>
+  <use href="#track" fill="none" stroke-width="2" class="lane-main"/>
+  <use href="#track" fill="none" stroke-width=".9" stroke-dasharray="5 7" class="lane-dash"/>
+
+  <!-- Directional Chevrons: 3 forward along top, 2 returning along bottom -->
+  <g stroke="currentColor" opacity=".88">
+    <use href="#arrow" x="228.5" y="76" class="scan"/>
+    <use href="#arrow" x="410" y="76"/>
+    <use href="#arrow" x="591.5" y="76" class="adapt"/>
+    <use href="#arrow" transform="translate(556 160) rotate(180)" class="adapt"/>
+    <use href="#arrow" transform="translate(264 160) rotate(180)" class="scan"/>
+  </g>
+
+  <!-- Node 1 (Top): Scan / Perceive (观察) — Field-vision radar cone + eye -->
+  <g transform="translate(138 76)" class="scan">
+    <circle class="ripple" style="animation-delay:-6.71s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-6.63s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-6.71s">
+      <circle r="10.5" fill="currentColor" opacity=".14"/>
+      <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
+      <circle r="2.4" fill="currentColor"/>
+    </g>
+    <g transform="translate(0 -31)">
+      <g class="glyph glyph-pop" style="animation-delay:-6.71s">
+        <path d="M-12.5-3Q0-12.5 12.5-3" opacity=".48"/>
+        <path d="M-10.5 3.5Q-5.2-3.5 0-3.5T10.5 3.5Q5.2 10.5 0 10.5T-10.5 3.5Z"/>
+        <circle cy="3.5" r="3.1"/>
+        <circle class="glyph-fill" cy="3.5" r="1.3"/>
+      </g>
+    </g>
+    <text class="label" y="28">Scan</text>
+    <text class="sublabel" y="43">Perceive</text>
+  </g>
+
+  <!-- Node 2 (Top): Read / Plan (预判) — Tactical chalkboard passing triangle & X/O -->
+  <g transform="translate(319 76)">
+    <circle class="ripple" style="animation-delay:-5.85s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-5.77s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-5.85s">
+      <circle r="10.5" fill="currentColor" opacity=".14"/>
+      <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
+      <circle r="2.4" fill="currentColor"/>
+    </g>
+    <g transform="translate(0 -31)">
+      <g class="glyph glyph-pop" style="animation-delay:-5.85s">
+        <circle cx="-9" cy="6.5" r="2.8"/>
+        <circle cx="9.5" cy="-7" r="2.8"/>
+        <path d="M-6.2 4.5L6.2-4.6"/>
+        <path d="M2.2-5.1L6.7-5.0L5.3-.7"/>
+        <path d="M-10-9.5l4.4 4.4M-5.6-9.5L-10-5.1" opacity=".78"/>
+        <path d="M2.5 7.5H10M7.2 4.8L10 7.5 7.2 10.2" opacity=".55" stroke-dasharray="2 2"/>
+      </g>
+    </g>
+    <text class="label" y="28">Read</text>
+    <text class="sublabel" y="43">Plan</text>
+  </g>
+
+  <!-- Node 3 (Top): Act / Execute (出球) — Soccer ball + curling through-ball trajectory -->
+  <g transform="translate(501 76)">
+    <circle class="ripple" style="animation-delay:-4.98s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-4.90s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-4.98s">
+      <circle r="10.5" fill="currentColor" opacity=".14"/>
+      <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
+      <circle r="2.4" fill="currentColor"/>
+    </g>
+    <g transform="translate(0 -31)">
+      <g class="glyph glyph-pop" style="animation-delay:-4.98s">
+        <circle cx="-5.5" cy="4.5" r="6.2" class="act-ball-bg"/>
+        <path d="M-5.50 2.00 L-3.12 3.73 L-4.03 6.52 L-6.97 6.52 L-7.88 3.73 Z" fill="currentColor" fill-opacity=".35"/>
+        <path d="M-5.50 2.00L-5.50 -1.70 M-3.12 3.73L0.40 2.58 M-4.03 6.52L-1.86 9.52 M-6.97 6.52L-9.14 9.52 M-7.88 3.73L-11.40 2.58"/>
+        <path d="M1.2-2.2Q6-9.5 13-9.5"/>
+        <path d="M9.4-12.5L13.4-9.5 9.4-6.4"/>
+        <path d="M-1 8.5L3.5 6.8" opacity=".48"/>
+      </g>
+    </g>
+    <text class="label" y="28">Act</text>
+    <text class="sublabel" y="43">Execute</text>
+  </g>
+
+  <!-- Node 4 (Top): Verify / Eval (评估) — Goal frame with net mesh & top-corner check -->
+  <g transform="translate(682 76)" class="adapt">
+    <circle class="ripple" style="animation-delay:-4.12s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-4.04s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-4.12s">
+      <circle r="10.5" fill="currentColor" opacity=".14"/>
+      <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
+      <circle r="2.4" fill="currentColor"/>
+    </g>
+    <g transform="translate(0 -31)">
+      <g class="glyph glyph-pop" style="animation-delay:-4.12s">
+        <path d="M-13 9V-5.5a1.8 1.8 0 0 1 1.8-1.8h22.4a1.8 1.8 0 0 1 1.8 1.8V9M-15 9h30"/>
+        <path d="M-7.5-7.3V9M0-7.3V9M7.5-7.3V9M-13-1.8h26M-13 3.6h26" stroke-width="1" opacity=".28"/>
+        <path d="m-5 1.8 3.6 3.6L6.6-2.8" stroke-width="2.2"/>
+      </g>
+    </g>
+    <text class="label" y="28">Verify</text>
+    <text class="sublabel" y="43">Eval</text>
+  </g>
+
+  <!-- Node 5 (Bottom Center Return): Adapt / Loop (轮转) — Pressing rotation arrows -->
+  <g transform="translate(410 160)" class="adapt">
+    <circle class="ripple" style="animation-delay:-2.01s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-1.93s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-2.01s">
+      <circle r="10.5" fill="currentColor" opacity=".14"/>
+      <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
+      <circle r="2.4" fill="currentColor"/>
+    </g>
+    <g transform="translate(0 -29)">
+      <g class="glyph glyph-pop" style="animation-delay:-2.01s">
+        <path d="M-10.5-1.5A10.8 10.8 0 0 1 8.6-6.8l2 2.8m0-7.5v7.5H3.2"/>
+        <path d="M10.5 1.5A10.8 10.8 0 0 1-8.6 6.8l-2-2.8m0 7.5v-7.5h7.4"/>
+        <circle r="2.2" class="glyph-fill" opacity=".8"/>
+      </g>
+    </g>
+    <text class="label" y="27">Adapt</text>
+    <text class="sublabel" y="42">Loop</text>
+  </g>
+
+  <!-- Large English bottom caption -->
+  <text class="tagline" x="410" y="255">Agent thinking comes from life. So does soccer.</text>
+
+  <!-- Clean Traveling Spinning Soccer Ball (no glow, shadow, or trail) -->
+  <g>
+    <animateMotion dur="6.8s" repeatCount="indefinite" rotate="auto">
+      <mpath href="#track"/>
+    </animateMotion>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="720" dur="1.9s" repeatCount="indefinite"/>
+      <circle r="6.8" class="ball-bg"/>
+      <path d="M0.00 -2.75 L2.62 -0.85 L1.62 2.22 L-1.62 2.22 L-2.62 -0.85 Z" class="ball-seam" stroke-width=".4" stroke-linejoin="round"/>
+      <path d="M0.00 -2.75L0.00 -6.80 M2.62 -0.85L6.47 -2.10 M1.62 2.22L4.00 5.50 M-1.62 2.22L-4.00 5.50 M-2.62 -0.85L-6.47 -2.10" fill="none" class="ball-seam" stroke-width=".95" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
