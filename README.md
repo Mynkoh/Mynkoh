@@ -1,60 +1,52 @@
 <p align="center">
-  <strong>方案一 · Animated WebP</strong><br>
-  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/banner.webp" width="100%" alt="Mynkoh animated WebP banner" />
+  <img src="./assets/banner.gif" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
 </p>
 
 <p align="center">
-  <strong>方案二 · Animated SVG</strong><br>
-  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/banner.svg" width="100%" alt="Mynkoh animated SVG banner" />
+  <img src="./assets/typing.svg" alt="Building agents that remember, act, and learn from every trace." />
 </p>
 
 <p align="center">
-  <a href="mailto:gouyuhou@gmail.com"><img src="https://img.shields.io/badge/Email-gouyuhou%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Mynkoh?tab=repositories"><img src="https://img.shields.io/badge/Projects-View%20repositories-111827?style=flat-square&logo=github&logoColor=white" alt="View repositories" /></a>
-  <img src="https://img.shields.io/badge/2027-本科在读-2563EB?style=flat-square" alt="2027 undergraduate" />
+  <img src="https://img.shields.io/badge/2027-本科在读-111827?style=flat-square" alt="2027 undergraduate" />
+  <img src="https://img.shields.io/badge/专注-AI_Agent-7C3AED?style=flat-square" alt="Focused on AI Agent" />
+  <a href="mailto:gouyuhou@gmail.com"><img src="https://img.shields.io/badge/Email-gouyuhou%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email: gouyuhou@gmail.com" /></a>
 </p>
 
 ## 👋 关于我
 
-你好，我是 **Mynkoh**，2027 届本科在读，专注 **AI Agent、后端与全栈工程**。
+你好，我是 **Mynkoh**，2027 届本科在读，专注 **AI Agent、后端与全栈工程**。欢迎通过 [gouyuhou@gmail.com](mailto:gouyuhou@gmail.com) 与我交流。
 
 我关心 Agent 如何把一次任务里的经验，变成下一次可以调用、验证和改进的能力。当前主要围绕下面几个方向持续实践：
 
-- **Agent Memory** 记忆写入、召回与上下文组织
-- **Tooling & Runtime** 工具调用、任务恢复与运行时可靠性
-- **Trace & Evaluation** 执行追踪、离线评测与反馈闭环
+- **Agent Memory**　记忆写入、召回与上下文组织
+- **Tooling & Runtime**　工具调用、任务恢复与运行时可靠性
+- **Trace & Evaluation**　执行追踪、离线评测与反馈闭环
 
-我也持续向 TeamAI CLI、EverOS、WeKnora、Linger、AgentScope、OpenClaw、Pydantic AI、DeerFlow 和 Hy-Memory 等 AI 开源项目贡献代码。
+我也持续向 TeamAI CLI、EverOS、WeKnora、Linger、AgentScope、OpenClaw、Pydantic AI、DeerFlow 和 Hy-Memory 等 AI 开源项目贡献代码，关注 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**。
 
 ## 📊 开源活动
 
 <p align="center">
-  <img src="assets/stats-card.svg" width="100%" alt="已合并 Pull Requests 统计" />
+  <a href="https://github.com/search?q=is%3Apr+author%3AMynkoh+is%3Amerged+-user%3AMynkoh+is%3Apublic&type=pullrequests"><img src="./assets/merged.svg" width="32%" alt="已合并 PR" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AMynkoh+is%3Amerged+-user%3AMynkoh+is%3Apublic&type=pullrequests"><img src="./assets/repos.svg" width="32%" alt="上游仓库" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AMynkoh+is%3Aopen+-user%3AMynkoh+is%3Apublic&type=pullrequests"><img src="./assets/open.svg" width="32%" alt="开放中 PR" /></a>
 </p>
-
-<h3>动态开源活动</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/agent-activity.gif" width="100%" alt="代码贪吃蛇和 Agent 反馈循环动画" />
-</p>
-
-<sub>GitHub Actions 自动生成，展示代码流动和 Agent 的 Memory → Reasoning → Action → Evaluation → Feedback 循环</sub>
-
-<h3>已合并的 Pull Requests</h3>
 
 <!-- PROFILE-STATS:START -->
-<p align="center"><a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-0.svg" alt="Tencent/teamai-cli" /></a></p>
-<p align="center"><a href="https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-1.svg" alt="EverMind-AI/EverOS" /></a></p>
-<p align="center"><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-2.svg" alt="Tencent/WeKnora" /></a></p>
-<p align="center"><a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-3.svg" alt="simplexai-labs/linger" /></a></p>
-<p align="center"><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-4.svg" alt="agentscope-ai/agentscope" /></a></p>
-<p align="center"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-5.svg" alt="openclaw/openclaw" /></a></p>
-<p align="center"><a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-6.svg" alt="pydantic/pydantic-ai" /></a></p>
-<p align="center"><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-7.svg" alt="bytedance/deer-flow" /></a></p>
-<p align="center"><a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="assets/repo-8.svg" alt="Tencent-Hunyuan/Hy-Memory" /></a></p>
-
-<sub>数据来源 GitHub REST API · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-28 11:10（UTC+8）</sub>
+**腾讯系 52** · EverOS 21 · 其他社区 19 · Linger 13　<sub>公开上游仓库 · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-28 11:46（UTC+8）</sub>
 <!-- PROFILE-STATS:END -->
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg" />
+    <img src="./assets/snake.svg" width="100%" alt="Mynkoh 的 GitHub 贡献图贪吃蛇动画" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./assets/activity-panel.svg" width="100%" alt="开源活动面板：已合并 PR 总数、各仓库分布与近 30 天合并节奏" />
+</p>
 
 ## 🧩 贡献方向
 
@@ -92,7 +84,10 @@
   <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,fastapi,electron,git,github&theme=light&perline=10" width="500" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, FastAPI, Electron, Git, GitHub" />
 </p>
 
+---
+
 <p align="center">
-  <a href="https://github.com/Mynkoh"><img src="https://img.shields.io/badge/GitHub-Mynkoh-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub Mynkoh" /></a>
-  <a href="mailto:gouyuhou@gmail.com"><img src="https://img.shields.io/badge/联系我-gouyuhou%40gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Contact Xiao Hou" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AMynkoh+is%3Amerged+-user%3AMynkoh+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/已合并的上游_PR-7C3AED?style=flat-square&logo=github&logoColor=white" alt="已合并的上游 PR" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AMynkoh+is%3Aopen+-user%3AMynkoh+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/开放中的上游_PR-111827?style=flat-square&logo=github&logoColor=white" alt="开放中的上游 PR" /></a>
+  <a href="mailto:gouyuhou@gmail.com"><img src="https://img.shields.io/badge/联系我-gouyuhou%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="联系我" /></a>
 </p>
