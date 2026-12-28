@@ -1,14 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="52" viewBox="0 0 760 52" role="img" aria-label="Building agents that remember, act, and learn from every trace.">
   <title>Building agents that remember, act, and learn from every trace.</title>
   <style>
-    text { fill: #111827; font: 600 23px "Nunito", "Segoe UI", "PingFang SC", Arial, sans-serif; letter-spacing: 0.01em; }
-    .kw { fill: #7c3aed; font-weight: 800; }
-    #cursor { fill: #7c3aed; }
+    svg { --ink: #111827; --purple: #7c3aed; }
     @media (prefers-color-scheme: dark) {
-      text { fill: #e6edf3; }
-      .kw { fill: #a78bfa; }
-      #cursor { fill: #a78bfa; }
+      svg { --ink: #e6edf3; --purple: #a78bfa; }
     }
+    text { fill: var(--ink); font: 600 23px "Nunito", "Segoe UI", "PingFang SC", Arial, sans-serif; letter-spacing: 0.01em; }
+    .kw { fill: var(--purple); font-weight: 800; }
+    #cursor { fill: var(--ink); }
     @keyframes type {
       0% { transform: scaleX(0); }
       48%, 100% { transform: scaleX(1); }
@@ -16,6 +15,18 @@
     @keyframes caret {
       0% { transform: translateX(0); }
       48%, 100% { transform: translateX(660px); }
+    }
+    /* Cursor takes the color of the character being typed:
+       remember = chars 21-28, act = 31-33, learn = 40-44 of 64,
+       typing spans 0-48% of the 7s loop. */
+    @keyframes cursorColor {
+      0%, 15.7% { fill: var(--ink); }
+      15.75%, 21.7% { fill: var(--purple); }
+      21.75%, 23.2% { fill: var(--ink); }
+      23.25%, 25.45% { fill: var(--purple); }
+      25.5%, 29.95% { fill: var(--ink); }
+      30%, 33.7% { fill: var(--purple); }
+      33.75%, 100% { fill: var(--ink); }
     }
     @keyframes blink {
       0%, 55% { opacity: 1; }
@@ -27,7 +38,7 @@
     }
     #window { transform-origin: 50px 0; animation: type 7s steps(64, end) infinite; }
     #caretMove { animation: caret 7s steps(64, end) infinite; }
-    #cursor { animation: blink 0.9s step-end infinite; }
+    #cursor { animation: blink 0.9s step-end infinite, cursorColor 7s linear infinite; }
     #line { animation: fade 7s ease infinite; }
   </style>
   <defs>
