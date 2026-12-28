@@ -1,5 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/mynkoh-hero.gif" width="100%" alt="Mynkoh animated profile banner" />
+  <strong>方案一 · Animated WebP</strong><br>
+  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/banner.webp" width="100%" alt="Mynkoh animated WebP banner" />
+</p>
+
+<p align="center">
+  <strong>方案二 · Animated SVG</strong><br>
+  <img src="https://raw.githubusercontent.com/Mynkoh/Mynkoh/master/assets/banner.svg" width="100%" alt="Mynkoh animated SVG banner" />
 </p>
 
 <p align="center">
