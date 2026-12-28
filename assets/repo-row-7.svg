@@ -21,6 +21,6 @@
 <rect x="438" y="18" width="22.2" height="10" rx="5" fill="var(--purple)" fill-opacity="0.51"/>
 <text class="count" x="706" y="23" dominant-baseline="central">3</text>
 <text class="unit" x="721" y="23" dominant-baseline="central">PR</text>
-<text class="stars" x="828" y="23" text-anchor="end" dominant-baseline="central">★ 86.8k</text>
+<text class="stars" x="828" y="23" text-anchor="end" dominant-baseline="central">★ 86.9k</text>
 <text class="arrow" x="852" y="23" text-anchor="middle" dominant-baseline="central">↗</text>
 </svg>
