@@ -222,12 +222,14 @@ function repoMergedUrl(full) {
 }
 
 function renderPanel(repos) {
-  const lines = [`<img src="./assets/activity-strip-head.svg" width="100%" alt="开源活动：已合并 PR 总览" /><br>`];
+  // No whitespace or <br> between strips: GitHub's line-height would otherwise
+  // open white gaps between the slices. align="top" kills the inline baseline gap.
+  const parts = [`<img src="./assets/activity-strip-head.svg" width="94%" align="top" alt="开源活动：已合并 PR 总览" />`];
   repos.forEach((r, i) => {
-    lines.push(`<a href="${esc(repoMergedUrl(r.full))}"><img src="./assets/activity-strip-${i}.svg" width="100%" alt="${esc(`${r.full}：${r.count} 个已合并 PR，点击查看`)}" /></a><br>`);
+    parts.push(`<a href="${esc(repoMergedUrl(r.full))}"><img src="./assets/activity-strip-${i}.svg" width="94%" align="top" alt="${esc(`${r.full}：${r.count} 个已合并 PR，点击查看`)}" /></a>`);
   });
-  lines.push(`<img src="./assets/activity-strip-foot.svg" width="100%" alt="" />`);
-  return `<p align="center">\n${lines.join('\n')}\n</p>`;
+  parts.push(`<img src="./assets/activity-strip-foot.svg" width="94%" align="top" alt="" />`);
+  return `<p align="center">${parts.join('')}</p>`;
 }
 
 const GROUP_LABELS = [
