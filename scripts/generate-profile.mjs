@@ -221,14 +221,15 @@ function repoMergedUrl(full) {
   return `https://github.com/${full}/pulls?q=${encodeURIComponent(`is:pr author:${USER} is:merged`)}`;
 }
 
+const CACHE_V = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 12);
 function renderPanel(repos) {
   // No whitespace or <br> between strips: GitHub's line-height would otherwise
   // open white gaps between the slices. align="top" kills the inline baseline gap.
-  const parts = [`<img src="./assets/activity-strip-head.svg" width="94%" align="top" alt="开源活动：已合并 PR 总览" />`];
+  const parts = [`<img src="./assets/activity-strip-head.svg?v=${CACHE_V}" width="94%" align="top" alt="开源活动：已合并 PR 总览" />`];
   repos.forEach((r, i) => {
-    parts.push(`<a href="${esc(repoMergedUrl(r.full))}"><img src="./assets/activity-strip-${i}.svg" width="94%" align="top" alt="${esc(`${r.full}：${r.count} 个已合并 PR，点击查看`)}" /></a>`);
+    parts.push(`<a href="${esc(repoMergedUrl(r.full))}"><img src="./assets/activity-strip-${i}.svg?v=${CACHE_V}" width="94%" align="top" alt="${esc(`${r.full}：${r.count} 个已合并 PR，点击查看`)}" /></a>`);
   });
-  parts.push(`<img src="./assets/activity-strip-foot.svg" width="94%" align="top" alt="" />`);
+  parts.push(`<img src="./assets/activity-strip-foot.svg?v=${CACHE_V}" width="94%" align="top" alt="" />`);
   return `<p align="center">${parts.join('')}</p>`;
 }
 
@@ -323,6 +324,7 @@ async function main() {
   const rowsMarker = /<!-- PROFILE-ROWS:START -->[\s\S]*?<!-- PROFILE-ROWS:END -->/;
   if (!rowsMarker.test(next)) die('README.md 里缺少 <!-- PROFILE-ROWS:START --> / <!-- PROFILE-ROWS:END --> 标记');
   next = next.replace(rowsMarker, `<!-- PROFILE-ROWS:START -->\n${renderPanel(repos)}\n<!-- PROFILE-ROWS:END -->`);
+  next = next.replace(/(\.\/assets\/(?:merged|repos|open|snake|snake-dark)\.svg)(?:\?v=\d+)?/g, `$1?v=${CACHE_V}`);
   await writeFile(readmePath, next, 'utf8');
   console.log('profile-stats: README.md 统计区已更新');
 }
