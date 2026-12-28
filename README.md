@@ -24,6 +24,8 @@
 
 我也持续向 TeamAI CLI、EverOS、WeKnora、Linger、AgentScope、OpenClaw、Pydantic AI、DeerFlow 和 Hy-Memory 等 AI 开源项目贡献代码，关注 **Agent 记忆、执行追踪、反馈机制与运行时可靠性**。
 
+代码之外，我也很喜欢踢足球。我的偶像是 **Messi**——不只是因为他的天赋，更因为他几十年如一日的专注、热爱和把一件事做到极致的长期主义，这也是我想带进 Agent 工程里的态度。如果你也喜欢足球、关注 AI Agent，或者恰好和我同频，欢迎发邮件到 [gouyuhou@gmail.com](mailto:gouyuhou@gmail.com) 与我交流，聊技术、聊比赛，都可以。
+
 ## 📊 开源活动
 
 <p align="center">
@@ -33,7 +35,7 @@
 </p>
 
 <!-- PROFILE-STATS:START -->
-**腾讯系 52** · EverOS 21 · 其他社区 19 · Linger 14　<sub>公开上游仓库 · 每天北京时间 07:00 / 23:00 自动刷新 · 更新于 2026-12-28 12:14（UTC+8）</sub>
+**腾讯系 52** · EverOS 21 · 其他社区 19 · Linger 14　<sub>公开上游仓库 · 每天北京时间 23:00 自动刷新 · 更新于 2026-12-28 12:29（UTC+8）</sub>
 <!-- PROFILE-STATS:END -->
 
 <p align="center">
@@ -45,8 +47,22 @@
 </p>
 
 <p align="center">
-  <img src="./assets/activity-panel.svg" width="100%" alt="开源活动面板：已合并 PR 总数、各仓库分布与近 30 天合并节奏" />
+  <img src="./assets/activity-summary.svg" width="100%" alt="开源活动总览：已合并 PR 总数与近 30 天合并节奏" />
 </p>
+
+<sub>点击任意一行，查看我在该仓库已合并的 PR ↓</sub>
+
+<!-- PROFILE-ROWS:START -->
+<p align="center"><a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-0.svg" width="100%" alt="Tencent/teamai-cli：34 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-1.svg" width="100%" alt="EverMind-AI/EverOS：21 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-2.svg" width="100%" alt="Tencent/WeKnora：16 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-3.svg" width="100%" alt="simplexai-labs/linger：14 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-4.svg" width="100%" alt="agentscope-ai/agentscope：6 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-5.svg" width="100%" alt="openclaw/openclaw：5 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-6.svg" width="100%" alt="pydantic/pydantic-ai：5 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-7.svg" width="100%" alt="bytedance/deer-flow：3 个已合并 PR，点击查看" /></a></p>
+<p align="center"><a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/repo-row-8.svg" width="100%" alt="Tencent-Hunyuan/Hy-Memory：2 个已合并 PR，点击查看" /></a></p>
+<!-- PROFILE-ROWS:END -->
 
 ## 🧩 贡献方向
 
