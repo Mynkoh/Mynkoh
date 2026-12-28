@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
+  <img src="./assets/banner-final.gif?v=202612281621" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
 </p>
 
 <p align="center">
