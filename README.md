@@ -26,6 +26,12 @@
 
 代码之外，我也很喜欢踢足球。我的偶像是 **Messi**——不只是因为他的天赋，更因为他几十年如一日的专注、热爱和把一件事做到极致的长期主义，这也是我想带进 Agent 工程里的态度。如果你也喜欢足球、关注 AI Agent，或者恰好和我同频，欢迎发邮件到 [gouyuhou@gmail.com](mailto:gouyuhou@gmail.com) 与我交流，聊技术、聊比赛，都可以。
 
+## ⚽ Agent 决策循环
+
+<p align="center">
+  <img src="./assets/soccer-decision-loop.svg" width="100%" alt="Soccer Decision Loop — Scan, Read, Act, Verify, Adapt" />
+</p>
+
 ## 📊 开源活动
 
 <p align="center">
