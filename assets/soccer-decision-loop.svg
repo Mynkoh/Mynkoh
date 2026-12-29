@@ -106,6 +106,63 @@
       .tagline { font-size: 22px; }
       .glyph { stroke-width: 2.2; }
     }
+
+    .ball-move { animation: ball-travel 6.8s linear infinite; will-change: transform; }
+    @keyframes ball-travel {
+      0% { transform: translate(118.0px, 76.0px); }
+      2% { transform: translate(146.6px, 76.0px); }
+      4% { transform: translate(175.3px, 76.0px); }
+      6% { transform: translate(203.9px, 76.0px); }
+      8% { transform: translate(232.6px, 76.0px); }
+      10% { transform: translate(261.2px, 76.0px); }
+      12% { transform: translate(289.8px, 76.0px); }
+      14% { transform: translate(318.5px, 76.0px); }
+      16% { transform: translate(347.1px, 76.0px); }
+      18% { transform: translate(375.7px, 76.0px); }
+      20% { transform: translate(404.4px, 76.0px); }
+      22% { transform: translate(433.0px, 76.0px); }
+      24% { transform: translate(461.7px, 76.0px); }
+      26% { transform: translate(490.3px, 76.0px); }
+      28% { transform: translate(518.9px, 76.0px); }
+      30% { transform: translate(547.6px, 76.0px); }
+      32% { transform: translate(576.2px, 76.0px); }
+      34% { transform: translate(604.8px, 76.0px); }
+      36% { transform: translate(633.5px, 76.0px); }
+      38% { transform: translate(662.1px, 76.0px); }
+      40% { transform: translate(690.8px, 76.0px); }
+      42% { transform: translate(718.9px, 79.6px); }
+      44% { transform: translate(739.4px, 98.8px); }
+      46% { transform: translate(743.1px, 126.6px); }
+      48% { transform: translate(728.5px, 150.6px); }
+      50% { transform: translate(702.0px, 160.0px); }
+      52% { transform: translate(673.4px, 160.0px); }
+      54% { transform: translate(644.7px, 160.0px); }
+      56% { transform: translate(616.1px, 160.0px); }
+      58% { transform: translate(587.4px, 160.0px); }
+      60% { transform: translate(558.8px, 160.0px); }
+      62% { transform: translate(530.2px, 160.0px); }
+      64% { transform: translate(501.5px, 160.0px); }
+      66% { transform: translate(472.9px, 160.0px); }
+      68% { transform: translate(444.3px, 160.0px); }
+      70% { transform: translate(415.6px, 160.0px); }
+      72% { transform: translate(387.0px, 160.0px); }
+      74% { transform: translate(358.3px, 160.0px); }
+      76% { transform: translate(329.7px, 160.0px); }
+      78% { transform: translate(301.1px, 160.0px); }
+      80% { transform: translate(272.4px, 160.0px); }
+      82% { transform: translate(243.8px, 160.0px); }
+      84% { transform: translate(215.2px, 160.0px); }
+      86% { transform: translate(186.5px, 160.0px); }
+      88% { transform: translate(157.9px, 160.0px); }
+      90% { transform: translate(129.2px, 160.0px); }
+      92% { transform: translate(101.1px, 156.4px); }
+      94% { transform: translate(80.6px, 137.2px); }
+      96% { transform: translate(76.9px, 109.4px); }
+      98% { transform: translate(91.5px, 85.4px); }
+      100% { transform: translate(118.0px, 76.0px); }
+    }
+    .ball-spin { transform-box: fill-box; transform-origin: center; animation: ball-spin 1.9s linear infinite; will-change: transform; }
+    @keyframes ball-spin { from { transform: rotate(0deg); } to { transform: rotate(720deg); } }
   </style>
 
   <!-- Soft Pastel Sage Soccer Pitch Background -->
@@ -139,9 +196,9 @@
   <rect x="8" y="8" width="804" height="272" rx="20" fill="none" stroke-width="1.2" class="turf-frame"/>
 
   <!-- Luminous Pill-Shaped Passing Lane Loop -->
-  <use href="#track" fill="none" stroke-width="6.5" class="lane-glow"/>
-  <use href="#track" fill="none" stroke-width="2" class="lane-main"/>
-  <use href="#track" fill="none" stroke-width=".9" stroke-dasharray="5 7" class="lane-dash"/>
+  <path d="M118 76H702a42 42 0 0 1 0 84H118a42 42 0 0 1 0 -84Z" fill="none" stroke-width="6.5" class="lane-glow"/>
+  <path d="M118 76H702a42 42 0 0 1 0 84H118a42 42 0 0 1 0 -84Z" fill="none" stroke-width="2" class="lane-main"/>
+  <path d="M118 76H702a42 42 0 0 1 0 84H118a42 42 0 0 1 0 -84Z" fill="none" stroke-width=".9" stroke-dasharray="5 7" class="lane-dash"/>
 
   <!-- Directional Chevrons: 3 forward along top, 2 returning along bottom -->
   <g stroke="currentColor" opacity=".88">
@@ -263,12 +320,8 @@
   <text class="tagline" x="410" y="255">Agent thinking comes from life. So does soccer.</text>
 
   <!-- Clean Traveling Spinning Soccer Ball (no glow, shadow, or trail) -->
-  <g>
-    <animateMotion dur="6.8s" repeatCount="indefinite" rotate="auto">
-      <mpath href="#track"/>
-    </animateMotion>
-    <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="720" dur="1.9s" repeatCount="indefinite"/>
+  <g class="ball-move">
+    <g class="ball-spin">
       <circle r="6.8" class="ball-bg"/>
       <path d="M0.00 -2.75 L2.62 -0.85 L1.62 2.22 L-1.62 2.22 L-2.62 -0.85 Z" class="ball-seam" stroke-width=".4" stroke-linejoin="round"/>
       <path d="M0.00 -2.75L0.00 -6.80 M2.62 -0.85L6.47 -2.10 M1.62 2.22L4.00 5.50 M-1.62 2.22L-4.00 5.50 M-2.62 -0.85L-6.47 -2.10" fill="none" class="ball-seam" stroke-width=".95" stroke-linecap="round"/>
