@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.gif?v=202612281647" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-static.gif?v=202612281626" />
-    <img src="./assets/banner-static.gif?v=202612281626" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-v2.gif?v=202612291232" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-static-v2.gif?v=202612291232" />
+    <img src="./assets/banner-static-v2.gif?v=202612291232" width="100%" alt="Mynkoh — Agent Engineer · Soccer，紫焰之眼动态横幅" />
   </picture>
 </p>
 
