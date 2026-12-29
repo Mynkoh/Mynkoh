@@ -39,7 +39,7 @@
 ## ⚽ Agent 决策循环
 
 <p align="center">
-  <img src="./assets/soccer-decision-loop.svg?v=202612291223" width="100%" alt="Soccer Decision Loop — Scan, Read, Act, Verify, Adapt" />
+  <img src="./assets/soccer-decision-loop.svg?v=202612291225" width="100%" alt="Soccer Decision Loop — Scan, Read, Act, Verify, Adapt" />
 </p>
 
 ## 📊 开源活动
