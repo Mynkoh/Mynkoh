@@ -50,11 +50,11 @@
     .glyph { fill: none; stroke: currentColor; stroke-width: 1.85; stroke-linecap: round; stroke-linejoin: round; }
     .glyph-fill { fill: currentColor; stroke: none; }
 
-    /* Punchy rhythm-game "pop" hit animations synced to 6.8s ball loop */
-    .pin-pop { transform-box: fill-box; transform-origin: center; animation: pin-hit 6.8s ease-out infinite; }
-    .ripple { fill: none; stroke: currentColor; stroke-width: 2.6; opacity: 0; transform-box: fill-box; transform-origin: center; animation: hit-ripple 6.8s ease-out infinite; }
-    .ripple-2 { fill: none; stroke: currentColor; stroke-width: 1.2; opacity: 0; transform-box: fill-box; transform-origin: center; animation: hit-ripple-2 6.8s ease-out infinite; }
-    .glyph-pop { transform-box: fill-box; transform-origin: center; animation: icon-hit 6.8s ease-out infinite; }
+    /* Punchy rhythm-game "pop" hit animations synced to 8.5s ball loop */
+    .pin-pop { transform-box: fill-box; transform-origin: center; animation: pin-hit 8.5s ease-out infinite; }
+    .ripple { fill: none; stroke: currentColor; stroke-width: 2.6; opacity: 0; transform-box: fill-box; transform-origin: center; animation: hit-ripple 8.5s ease-out infinite; }
+    .ripple-2 { fill: none; stroke: currentColor; stroke-width: 1.2; opacity: 0; transform-box: fill-box; transform-origin: center; animation: hit-ripple-2 8.5s ease-out infinite; }
+    .glyph-pop { transform-box: fill-box; transform-origin: center; animation: icon-hit 8.5s ease-out infinite; }
 
     @keyframes pin-hit {
       0% { transform: scale(1.40); }
@@ -107,7 +107,7 @@
       .glyph { stroke-width: 2.2; }
     }
 
-    .ball-move { animation: ball-travel 6.8s linear infinite; }
+    .ball-move { animation: ball-travel 8.5s linear infinite; }
     @keyframes ball-travel {
       0.000% { transform: translate(118.00px, 76.00px); }
       0.417% { transform: translate(123.97px, 76.00px); }
@@ -401,15 +401,15 @@
 
   <!-- Node 1 (Top): Scan / Perceive (观察) — Field-vision radar cone + eye -->
   <g transform="translate(138 76)" class="scan">
-    <circle class="ripple" style="animation-delay:-6.71s" r="12"/>
-    <circle class="ripple-2" style="animation-delay:-6.63s" r="12"/>
-    <g class="pin-pop" style="animation-delay:-6.71s">
+    <circle class="ripple" style="animation-delay:-8.39s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-8.29s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-8.39s">
       <circle r="10.5" fill="currentColor" opacity=".14"/>
       <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
       <circle r="2.4" fill="currentColor"/>
     </g>
     <g transform="translate(0 -31)">
-      <g class="glyph glyph-pop" style="animation-delay:-6.71s">
+      <g class="glyph glyph-pop" style="animation-delay:-8.39s">
         <path d="M-12.5-3Q0-12.5 12.5-3" opacity=".48"/>
         <path d="M-10.5 3.5Q-5.2-3.5 0-3.5T10.5 3.5Q5.2 10.5 0 10.5T-10.5 3.5Z"/>
         <circle cy="3.5" r="3.1"/>
@@ -422,15 +422,15 @@
 
   <!-- Node 2 (Top): Read / Plan (预判) — Tactical chalkboard passing triangle & X/O -->
   <g transform="translate(319 76)">
-    <circle class="ripple" style="animation-delay:-5.85s" r="12"/>
-    <circle class="ripple-2" style="animation-delay:-5.77s" r="12"/>
-    <g class="pin-pop" style="animation-delay:-5.85s">
+    <circle class="ripple" style="animation-delay:-7.31s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-7.21s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-7.31s">
       <circle r="10.5" fill="currentColor" opacity=".14"/>
       <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
       <circle r="2.4" fill="currentColor"/>
     </g>
     <g transform="translate(0 -31)">
-      <g class="glyph glyph-pop" style="animation-delay:-5.85s">
+      <g class="glyph glyph-pop" style="animation-delay:-7.31s">
         <circle cx="-9" cy="6.5" r="2.8"/>
         <circle cx="9.5" cy="-7" r="2.8"/>
         <path d="M-6.2 4.5L6.2-4.6"/>
@@ -445,15 +445,15 @@
 
   <!-- Node 3 (Top): Act / Execute (出球) — Soccer ball + curling through-ball trajectory -->
   <g transform="translate(501 76)">
-    <circle class="ripple" style="animation-delay:-4.98s" r="12"/>
-    <circle class="ripple-2" style="animation-delay:-4.90s" r="12"/>
-    <g class="pin-pop" style="animation-delay:-4.98s">
+    <circle class="ripple" style="animation-delay:-6.23s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-6.12s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-6.23s">
       <circle r="10.5" fill="currentColor" opacity=".14"/>
       <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
       <circle r="2.4" fill="currentColor"/>
     </g>
     <g transform="translate(0 -31)">
-      <g class="glyph glyph-pop" style="animation-delay:-4.98s">
+      <g class="glyph glyph-pop" style="animation-delay:-6.23s">
         <circle cx="-5.5" cy="4.5" r="6.2" class="act-ball-bg"/>
         <path d="M-5.50 2.00 L-3.12 3.73 L-4.03 6.52 L-6.97 6.52 L-7.88 3.73 Z" fill="currentColor" fill-opacity=".35"/>
         <path d="M-5.50 2.00L-5.50 -1.70 M-3.12 3.73L0.40 2.58 M-4.03 6.52L-1.86 9.52 M-6.97 6.52L-9.14 9.52 M-7.88 3.73L-11.40 2.58"/>
@@ -468,15 +468,15 @@
 
   <!-- Node 4 (Top): Verify / Eval (评估) — Goal frame with net mesh & top-corner check -->
   <g transform="translate(682 76)" class="adapt">
-    <circle class="ripple" style="animation-delay:-4.12s" r="12"/>
-    <circle class="ripple-2" style="animation-delay:-4.04s" r="12"/>
-    <g class="pin-pop" style="animation-delay:-4.12s">
+    <circle class="ripple" style="animation-delay:-5.15s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-5.05s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-5.15s">
       <circle r="10.5" fill="currentColor" opacity=".14"/>
       <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
       <circle r="2.4" fill="currentColor"/>
     </g>
     <g transform="translate(0 -31)">
-      <g class="glyph glyph-pop" style="animation-delay:-4.12s">
+      <g class="glyph glyph-pop" style="animation-delay:-5.15s">
         <path d="M-13 9V-5.5a1.8 1.8 0 0 1 1.8-1.8h22.4a1.8 1.8 0 0 1 1.8 1.8V9M-15 9h30"/>
         <path d="M-7.5-7.3V9M0-7.3V9M7.5-7.3V9M-13-1.8h26M-13 3.6h26" stroke-width="1" opacity=".28"/>
         <path d="m-5 1.8 3.6 3.6L6.6-2.8" stroke-width="2.2"/>
@@ -488,15 +488,15 @@
 
   <!-- Node 5 (Bottom Center Return): Adapt / Loop (轮转) — Pressing rotation arrows -->
   <g transform="translate(410 160)" class="adapt">
-    <circle class="ripple" style="animation-delay:-2.01s" r="12"/>
-    <circle class="ripple-2" style="animation-delay:-1.93s" r="12"/>
-    <g class="pin-pop" style="animation-delay:-2.01s">
+    <circle class="ripple" style="animation-delay:-2.51s" r="12"/>
+    <circle class="ripple-2" style="animation-delay:-2.41s" r="12"/>
+    <g class="pin-pop" style="animation-delay:-2.51s">
       <circle r="10.5" fill="currentColor" opacity=".14"/>
       <circle r="6.2" class="pin-bg" stroke="currentColor" stroke-width="1.6"/>
       <circle r="2.4" fill="currentColor"/>
     </g>
     <g transform="translate(0 -29)">
-      <g class="glyph glyph-pop" style="animation-delay:-2.01s">
+      <g class="glyph glyph-pop" style="animation-delay:-2.51s">
         <path d="M-10.5-1.5A10.8 10.8 0 0 1 8.6-6.8l2 2.8m0-7.5v7.5H3.2"/>
         <path d="M10.5 1.5A10.8 10.8 0 0 1-8.6 6.8l-2-2.8m0 7.5v-7.5h7.4"/>
         <circle r="2.2" class="glyph-fill" opacity=".8"/>
