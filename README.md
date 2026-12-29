@@ -66,6 +66,25 @@
 <p align="center"><img src="./assets/activity-strip-head.svg?v=202612290002" width="94%" align="top" alt="开源活动：已合并 PR 总览" /><a href="https://github.com/Tencent/teamai-cli/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-0.svg?v=202612290002" width="94%" align="top" alt="Tencent/teamai-cli：34 个已合并 PR，点击查看" /></a><a href="https://github.com/EverMind-AI/EverOS/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-1.svg?v=202612290002" width="94%" align="top" alt="EverMind-AI/EverOS：21 个已合并 PR，点击查看" /></a><a href="https://github.com/Tencent/WeKnora/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-2.svg?v=202612290002" width="94%" align="top" alt="Tencent/WeKnora：16 个已合并 PR，点击查看" /></a><a href="https://github.com/simplexai-labs/linger/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-3.svg?v=202612290002" width="94%" align="top" alt="simplexai-labs/linger：14 个已合并 PR，点击查看" /></a><a href="https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-4.svg?v=202612290002" width="94%" align="top" alt="agentscope-ai/agentscope：7 个已合并 PR，点击查看" /></a><a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-5.svg?v=202612290002" width="94%" align="top" alt="openclaw/openclaw：5 个已合并 PR，点击查看" /></a><a href="https://github.com/pydantic/pydantic-ai/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-6.svg?v=202612290002" width="94%" align="top" alt="pydantic/pydantic-ai：5 个已合并 PR，点击查看" /></a><a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-7.svg?v=202612290002" width="94%" align="top" alt="bytedance/deer-flow：3 个已合并 PR，点击查看" /></a><a href="https://github.com/Tencent-Hunyuan/Hy-Memory/pulls?q=is%3Apr%20author%3AMynkoh%20is%3Amerged"><img src="./assets/activity-strip-8.svg?v=202612290002" width="94%" align="top" alt="Tencent-Hunyuan/Hy-Memory：2 个已合并 PR，点击查看" /></a><img src="./assets/activity-strip-foot.svg?v=202612290002" width="94%" align="top" alt="" /></p>
 <!-- PROFILE-ROWS:END -->
 
+## 🏆 精选开源贡献
+
+> 不只是提 PR —— 每一项都附带可复现的实验或回归测试，用数据证明修复有效。
+
+**[TeamAI CLI](https://github.com/Tencent/teamai-cli)** · Agent Runtime & Tooling
+
+- Windows 下 Codex Hook 改为异步执行：受控延迟实验中，工具调用后的前台等待从 **10,039 ms → 32 ms**，且保留旧版本兼容。[#2528](https://github.com/Tencent/teamai-cli/pull/2528)
+- 跨 Agent 会话迁移的数据完整性：修复工具调用丢失与图片 MIME 类型识别错误。[#2658](https://github.com/Tencent/teamai-cli/pull/2658) · [#2659](https://github.com/Tencent/teamai-cli/pull/2659)
+
+**[EverOS](https://github.com/EverMind-AI/EverOS)** · Agent Memory
+
+- LanceDB 原子事实召回公平性：解决单个 Episode 独占候选池的问题，双 Episode 回归测试覆盖 **1/2 → 2/2**。[#760](https://github.com/EverMind-AI/EverOS/pull/760)
+- MCP 记忆读写、重复写入防护、会话删除后状态恢复等 6 项修复，已随 [everos-mcp 0.2.1](https://github.com/EverMind-AI/EverOS/releases/tag/mcp-v0.2.1) 正式发布。
+
+**[WeKnora](https://github.com/Tencent/WeKnora)** · RAG & Reliability
+
+- 大 PDF 并发解析的 gRPC 预读内存问题：配对 Linux 回归实验中，失败次数 **9/60 → 0/60**，原有内存断言保持不变。[#6712](https://github.com/Tencent/WeKnora/pull/6712)
+- 文档检索、知识库处理、记忆召回的边界修复共 14 项，已收录于 [v0.9.3](https://github.com/Tencent/WeKnora/releases/tag/v0.9.3) 正式版本。
+
 ## 🧩 最近在解决的问题
 
 - **记忆何时该写、何时该忘**　让 Agent 的长期记忆有边界：写入有门槛，召回可解释，过期能清理。
