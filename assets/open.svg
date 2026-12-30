@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="286" height="80" viewBox="0 0 286 80" role="img" aria-label="开放中 PR 90">
-<title>开放中 PR 90</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="80" viewBox="0 0 286 80" role="img" aria-label="开放中 PR 92">
+<title>开放中 PR 92</title>
 <style>
   text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif; }
   svg { --bg: #ffffff; --fg: #111827; --t2: #4b5563; --t3: #9ca3af; --div: #e5e7eb; --purple: #7c3aed; --track: #ede9fe; }
@@ -13,7 +13,7 @@
 <rect x="0.5" y="0.5" width="285" height="79" rx="14" fill="var(--bg)" stroke="var(--div)"/>
 <rect x="0" y="14" width="4" height="52" rx="2" fill="var(--purple)"/>
 <text class="en" x="22" y="27">OPEN PRS</text>
-<text class="num" x="22" y="64">90</text>
+<text class="num" x="22" y="64">92</text>
 <text class="label" x="74" y="64">开放中 PR</text>
 <circle cx="222" cy="22" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
 <circle cx="236" cy="22" r="3.4" fill="var(--purple)" fill-opacity="0.9"/>
